@@ -1,0 +1,54 @@
+---
+description: "Set up a new store in order: address and hours, services, staff, booking rules, payments, look and first booking."
+---
+
+# Set up your store
+
+Do these in order. Each step works on its own, so you can stop and come back.
+
+## 1. Your store
+
+Open **Settings › Stores** and add the address and opening hours. Customers can only book while the store is open.
+
+![The list of stores with their address, hours, services and areas](/images/en/stores.webp)
+
+1. **Add store.** One for each address you work from.
+2. **A store.** Press it to change the address, contact details and hours.
+
+## 2. Services
+
+Open **Services & team** and add what you offer, with its length and price. See [Services](/team/services).
+
+## 3. Staff
+
+Add the people who do the work and choose their services and hours. If nobody is booked by name, as in a restaurant, skip this step. See [Staff](/team/staff).
+
+## 4. Booking rules
+
+Open **Settings › Booking rules** and press **Set up online bookings**. Decide how far ahead customers can book and whether you confirm each booking yourself. See [Booking rules](/bookings/rules).
+
+## 5. Checkout and tax
+
+Open **Settings › Store details** and **Checkout settings**. Enter your ABN and say whether you are registered for GST, so your invoices are right. Turn on tips if you take them.
+
+## 6. Card payments
+
+To be paid online, for example for gift cards, connect a Stripe account in **Settings › Card payments**. See [Card payments](/settings/card-payments).
+
+## 7. The look
+
+Upload your logo and pick a colour. See [Storefront and logo](/settings/storefront).
+
+## 8. Try it
+
+Open your storefront on your phone and make a booking as a customer. It appears on the **Today** page. Cancel it when you are done.
+
+## Where the settings are
+
+![The settings page with its groups: business, scheduling, customers, your website, account and billing](/images/en/settings.webp)
+
+1. **Stores.** Addresses and opening hours.
+2. **Booking rules.** How customers can book and cancel.
+3. **Appearance.** Colours, with a live preview.
+4. **Card payments.** The account online payments go to.
+5. **Admin access.** Who can sign in and what they can do.

@@ -1,0 +1,72 @@
+/* The colours of the Storelf app and admin. */
+:root {
+  --vp-c-brand-1: #1f5650;
+  --vp-c-brand-2: #2f6e67;
+  --vp-c-brand-3: #2f6e67;
+  --vp-c-brand-soft: rgba(47, 110, 103, 0.13);
+  --vp-home-hero-name-color: #1f5650;
+}
+
+.dark {
+  --vp-c-brand-1: #7ccfc3;
+  --vp-c-brand-2: #63bdb0;
+  --vp-c-brand-3: #2f6e67;
+  --vp-c-brand-soft: rgba(124, 207, 195, 0.16);
+  --vp-home-hero-name-color: #7ccfc3;
+}
+
+.VPNavBarTitle .logo { height: 24px; }
+
+.vp-doc img {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  cursor: zoom-in;
+  display: block;
+  height: auto;
+  margin: 20px 0 12px;
+  max-width: 100%;
+}
+
+/* Phone screens stand side by side, each in its own column. */
+.vp-doc .phones { display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); margin: 20px 0; }
+.vp-doc .phones p { margin: 0; }
+.vp-doc .phones img { border-radius: 24px; margin: 0; max-width: 280px; width: 100%; }
+
+dialog.enlarged {
+  background: var(--vp-c-bg);
+  border: 0;
+  cursor: zoom-out;
+  height: 100dvh;
+  max-height: none;
+  max-width: none;
+  overflow: auto;
+  padding: 0;
+  width: 100vw;
+}
+dialog.enlarged img { margin: auto; max-width: none; min-width: min(100vw, 1200px); width: 100vw; }
+@media (max-width: 760px) { dialog.enlarged img { width: 1100px; } }
+
+.vp-doc img.phone { border-radius: 24px; max-width: 280px; }
+
+/* The picture on the home page: the product itself, not an icon. */
+.VPHero .image-container { height: auto; transform: none; width: 100%; }
+.VPHero .image-bg { display: none; }
+.VPHero .image-src { border: 1px solid var(--vp-c-divider); border-radius: 12px; box-shadow: 0 16px 40px rgba(23, 58, 54, 0.14); max-height: none; max-width: 100%; position: static; transform: none; }
+.VPHero .image { margin: 0 0 32px; }
+@media (min-width: 960px) {
+  .VPHero .container { align-items: center; }
+  .VPHero .main { padding-right: 32px; width: 44%; }
+  .VPHero .image { margin: 0; width: 56%; }
+  .VPHero .heading .text { font-size: 44px; line-height: 1.15; }
+}
+
+/* The devices a page is about. */
+.vp-doc .devices { align-items: center; display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 24px; }
+.vp-doc .devices .device { border: 1px solid var(--vp-c-brand-soft); border-radius: 999px; color: var(--vp-c-brand-1); font-size: 14px; font-weight: 600; line-height: 1.4; padding: 6px 14px; text-decoration: none; }
+.vp-doc .devices .here { background: var(--vp-c-brand-soft); }
+.vp-doc .devices a.device:hover { border-color: var(--vp-c-brand-1); }
+.vp-doc .devices .soon { color: var(--vp-c-text-2); font-size: 14px; font-weight: 400; }
+
+/* What works on which device: the headings stay whole on a phone. */
+.vp-doc .matrix th { word-break: keep-all; }
+@media (max-width: 760px) { .vp-doc .matrix :is(th, td) { font-size: 13px; padding: 8px 6px; } }

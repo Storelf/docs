@@ -1,0 +1,92 @@
+name: Build and deploy documentation
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Build and audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm audit
+      - run: npm run build
+      - run: npm run check
+      - name: Include Vercel routing configuration
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          mv .vitepress/dist site
+          cp vercel.json site/
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          name: docs-site
+          path: site/
+          if-no-files-found: error
+          retention-days: 3
+
+  deploy:
+    name: Publish to Vercel
+    needs: check
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write
+    concurrency: docs-production
+    environment:
+      name: production
+      url: https://docs.storelf.com
+    env:
+      VERCEL_ORG_ID: ${{ vars.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ vars.VERCEL_PROJECT_ID }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          name: docs-site
+          path: site
+      - name: Authenticate Vercel with GitHub OIDC
+        uses: vercel/authenticate-cli-action@1d60c0e74a487523ecfe0345df7d8045e187d70a # v1.0.0
+        with:
+          team: ${{ vars.VERCEL_ORG_ID }}
+          policy: ${{ vars.VERCEL_OIDC_POLICY_ID }}
+      - name: Deploy the checked site
+        run: |
+          remote_main="$(git ls-remote origin refs/heads/main | cut -f1)"
+          if [[ "$remote_main" != "$GITHUB_SHA" ]]; then
+            echo "A newer main revision is available. Deploy that revision instead." >&2
+            exit 1
+          fi
+          python3 .github/scripts/publish.py site "$GITHUB_SHA"
+      - name: Verify the public site
+        run: |
+          set -o pipefail
+          site=https://docs.storelf.com
+          get() { curl -fsS --retry 6 --retry-all-errors "$@"; }
+          get "$site/" | grep -F 'Storelf Docs' >/dev/null
+          get "$site/zh/" | grep -F 'Storelf 文档' >/dev/null
+          get "$site/checkout/take-payment" >/dev/null
+          get "$site/sitemap.xml" >/dev/null
+          get "$site/zh/llms.txt" | grep -F '/zh/checkout/take-payment.md' >/dev/null
+          get -I "$site/images/en/checkout.webp" | grep -Fi 'content-type: image/webp' >/dev/null
+          get -I "$site/checkout/take-payment.md" | grep -Fi 'content-type: text/markdown' >/dev/null
