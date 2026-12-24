@@ -82,3 +82,7 @@ dialog.enlarged img { margin: auto; max-width: none; min-width: min(100vw, 1200p
 .vp-doc .where li::before { background: #c74a06; border-radius: 50%; color: #fff; content: counter(step); flex: none; font-size: 13px; font-weight: 700; height: 22px; line-height: 22px; margin-top: 2px; text-align: center; width: 22px; }
 .vp-doc .where img { margin: 14px 0 0; max-width: min(100%, 560px); }
 .vp-doc img.half { max-width: min(100%, 420px); }
+
+/* Tables of roles: short words in many columns stay whole on a phone. */
+.vp-doc .levels :is(th, td) { word-break: keep-all; }
+.vp-doc .levels :is(th, td):not(:first-child) { padding-inline: 10px; }

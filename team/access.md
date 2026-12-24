@@ -20,6 +20,8 @@ For someone on your team, use **Give admin access** in the [staff list](/team/st
 
 ## Ready-made roles
 
+<div class="levels">
+
 | | Store Manager | Front Desk | Accountant |
 | --- | --- | --- | --- |
 | Bookings | Manage | Manage | — |
@@ -32,6 +34,8 @@ For someone on your team, use **Give admin access** in the [staff list](/team/st
 | Store settings and apps | Manage | — | — |
 | Refunds and voids | ✓ | — | — |
 | Delete bookings and customers | ✓ | — | — |
+
+</div>
 
 The team, the plan, the payment account and deleting the store stay with the **Store Owner**.
 
