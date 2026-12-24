@@ -62,6 +62,7 @@ export const where = {
   'new-booking': from('bookings', say('At the top right, press **New booking**.', '点右上角的**新建预约**。')),
   'staff-today': from('bookings', press('Add someone for today', '添加今天上班的人')),
   'google-links': from('booking-rules', say('Scroll down to **Booking links for Google**.', '往下找到 **Google 预约链接**。')),
+  'booking-settings': from('booking-rules', say('At the right of the store, press **Edit**.', '点门店右边的**编辑**。')),
   bill: from('checkout', say('Press who did it, then the service.', '点谁做的，再点做了什么服务。')),
   sale: from('sales', say('Press a sale in the list.', '在列表里点一单。'), say('To void it, press **⋯** at the top right.', '要作废，点右上角的 **⋯** 。')),
   'gift-card': from('gift-orders', say('At the right of the card, press **⋯**, then **View**.', '点这张卡右边的 **⋯** ，再点**查看**。')),

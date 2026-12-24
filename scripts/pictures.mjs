@@ -12,6 +12,19 @@ const panel = async ({ page }) => {
   const [left, bottom] = await dialog.evaluate(box => [box.querySelector('h2').getBoundingClientRect().left, Math.max(...[...box.querySelectorAll('button, input, textarea, p')].map(item => item.getBoundingClientRect().bottom))])
   return { left: left - 20, top: 0, right: 1180, bottom: bottom + 24 }
 }
+// The form with the booking rules of the first store.
+const bookingRules = async ({ page, t, go }) => {
+  await go('/admin/booking-settings')
+  await exact(page, t('Edit', '编辑')).first().click()
+  await page.locator('#deposit_rule').waitFor()
+}
+const askDeposit = async tools => {
+  const { page, t } = tools
+  await bookingRules(tools)
+  await page.locator('#deposit_rule').click()
+  await page.getByText(t('Share of the price', '按价格的百分比'), { exact: true }).filter({ visible: true }).last().click()
+  await page.locator('#deposit_rule_value').fill('20')
+}
 const complete = ({ page, t }) => page.getByRole('button', { name: t(/^Complete sale/, /^完成收款/) })
 const exact = (scope, name) => scope.getByRole('button', { name, exact: true })
 const field = (scope, name) => scope.getByLabel(name, { exact: true })
@@ -143,8 +156,22 @@ export default {
     path: '/admin/booking-settings', crop: down(({ page, t }) => page.getByText(t(/^Automatically confirm/, /^自动确认/)).locator('xpath=..')),
     marks: ({ page, t }) => [
       page.getByText(t('Set up online bookings', '设置在线预约')), exact(page, t('Edit', '编辑')), page.getByText(t(/^How far ahead/, /^客人可以预约未来/)).locator('xpath=..'),
+      page.getByText(t(/^Deposit when booking online/, /^网上预约收订金/)).locator('xpath=..'), page.getByText(t(/^Texts to customers/, /^发给顾客的短信/)).locator('xpath=..'),
       page.getByText(t(/^Bookings without payment/, /^无需付款的预约/)).locator('xpath=..'), page.getByText(t(/^Automatically confirm/, /^自动确认/)).locator('xpath=..'),
     ],
+  },
+  'deposit-rule': {
+    path: '/admin/booking-settings', act: askDeposit,
+    crop: async ({ page, t }) => ({ around: [page.getByRole('heading', { name: t('Deposit when booking online', '网上预约收订金') }), page.getByText(t(/^Paying confirms the booking/, /^顾客付款后，预约立即确认/))] }),
+    marks: ({ page }) => [page.locator('#deposit_rule'), page.locator('#deposit_rule_value')],
+  },
+  'booking-texts': {
+    path: '/admin/booking-settings', act: async tools => {
+      await bookingRules(tools)
+      await tools.page.locator('#text_messages').click()
+    },
+    crop: async ({ page, t }) => ({ around: [page.locator('#text_messages_title'), page.getByText(t('Reminder, confirmation and changes', '提醒、确认和变更'), { exact: true }).last()] }),
+    marks: ({ page, t }) => [[page.getByText(t('No texts', '不发短信'), { exact: true }).last(), 'right'], [page.getByText(t('Reminder the day before', '前一天提醒'), { exact: true }).last(), 'right'], [page.getByText(t('Reminder, confirmation and changes', '提醒、确认和变更'), { exact: true }).last(), 'right']],
   },
   'google-links': {
     path: '/admin/booking-settings', crop: async ({ page, t }) => ({ left: 270, right: 1180, around: [page.getByText(t('Booking links for Google', 'Google 预约链接')), page.getByText('Deep tissue massage').first()] }),
@@ -178,6 +205,23 @@ export default {
       await page.locator('table').first().evaluate(box => window.scrollTo(0, box.getBoundingClientRect().top + scrollY - 190))
     },
     marks: ({ page }) => [page.locator('table').first()],
+  },
+  'deposit-book': {
+    view: 'phone', path: '/book', fixed: true, act: async tools => {
+      const { page, t, go } = tools
+      await page.setViewportSize({ width: 1180, height: 820 })
+      await askDeposit(tools)
+      const save = page.getByRole('button', { name: t('Save changes', '保存更改') })
+      await save.click()
+      await save.waitFor({ state: 'hidden' })
+      await page.setViewportSize({ width: 390, height: 780 })
+      await go('/book')
+      const store = page.locator('#step-location label')
+      if (await store.count()) await store.first().click()
+      await page.locator('#step-service').getByText('Remedial massage').click()
+      await page.locator('aside').getByRole('button').evaluate(button => window.scrollTo(0, button.getBoundingClientRect().bottom + scrollY - 700))
+    },
+    marks: ({ page, t }) => [page.getByText(t('Deposit to pay now', '现在支付订金')).locator('xpath=ancestor::dl[1]'), page.locator('aside').getByRole('button')],
   },
   'book-details': {
     first: 3, customer: true, view: 'phone', path: '/book', fixed: true, act: async ({ page, t }) => {

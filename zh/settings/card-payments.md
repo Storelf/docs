@@ -6,7 +6,7 @@ description: 连接 Stripe 账户，让顾客在网上付款，并了解钱会�
 
 <Devices />
 
-网上付款通过 [Stripe](https://stripe.com/au) 处理，直接进你自己的账户。在网上卖礼品卡需要先连接。
+网上付款通过 [Stripe](https://stripe.com/au) 处理，直接进你自己的账户。在网上卖礼品卡、收[订金](/zh/bookings/deposits)都需要先连接。
 
 ## 连接账户
 
