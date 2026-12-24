@@ -6,7 +6,7 @@ description: 添加服务的时长、价格和快捷代码，选择谁来做，�
 
 <Devices />
 
-打开**服务与团队**。
+<Where to="services" />
 
 ![服务列表，显示时长、能做的人和价格](/images/zh/services.webp)
 

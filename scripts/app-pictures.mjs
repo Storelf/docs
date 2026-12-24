@@ -1,6 +1,10 @@
 // Screens of the app's sample store. file: the picture the app saved; crop and marks are
 // [left, top, width, height] as parts of that picture. zh replaces them where Chinese text is shorter.
 export default {
+  // Where the menus are
+  'app-menu': { file: 'pad-private/customers-covered', crop: [0, 0, 0.48, 1], marks: [[0.0145, 0.112, 0.154, 0.484], [0.0145, 0.853, 0.154, 0.044], [0.0145, 0.908, 0.154, 0.053]] },
+  'app-phone-menu': { file: 'phone/search', phone: true, marks: [[0.07, 0.905, 0.5, 0.062], [0.605, 0.905, 0.13, 0.062], [0.77, 0.905, 0.155, 0.062]] },
+  'app-staff-menu': { file: 'phone-staff/calendar', phone: true, marks: [[0.07, 0.905, 0.62, 0.062], [0.74, 0.905, 0.17, 0.062]] },
   // Mac and iPad
   'app-today': { file: 'pad/today', marks: [[0.194, 0.109, 0.193, 0.061], [0.199, 0.325, 0.09, 0.08], [0.807, 0.109, 0.18, 0.363], [0.807, 0.487, 0.18, 0.166], [0.0145, 0.908, 0.154, 0.053]] },
   'app-new-booking': { file: 'pad/new-booking', crop: [0.1, 0.17, 0.8, 0.67], marks: [[0.134, 0.298, 0.194, 0.34], [0.353, 0.298, 0.247, 0.054], [0.353, 0.385, 0.287, 0.175], [0.663, 0.3, 0.202, 0.054], [0.663, 0.744, 0.202, 0.054]] },

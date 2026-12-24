@@ -8,6 +8,8 @@ description: Set usual hours once, change a single day, and answer requests for 
 
 **Services & team › Roster** shows who works when, one week at a time. Customers can only book people who are working.
 
+<Where to="roster" />
+
 ![The roster of a week, with requests for time off at the top](/images/en/roster.webp)
 
 1. **Approve.** The days become time off, and the person cannot be booked.
@@ -16,6 +18,8 @@ description: Set usual hours once, change a single day, and answer requests for 
 4. **One day.** Press it to change only that day.
 
 ## Usual hours
+
+<Where to="roster-hours" again />
 
 ![The form for someone’s usual hours, when they start, and time off](/images/en/roster-hours.webp)
 
@@ -46,11 +50,15 @@ Owners and managers. The front desk can look at the roster.
 
 Open **More › Time off requests**. You can add a few words to your answer. If there are still bookings on those days, you see how many.
 
+<Where to="phone-leave" />
+
 ![Requests for time off with buttons to approve and decline](/images/en/app-phone-leave.webp){.phone}
 
 ## Staff on their own phone {#staff-phone}
 
 **Me › My hours** shows the week. **Me › Time off** is for asking.
+
+<Where to="staff-leave" />
 
 <div class="phones">
 

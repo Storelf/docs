@@ -8,6 +8,8 @@ description: 按日、按周或用列表查看预约，修改时间、加时或�
 
 **预约 › 日**把员工并排显示，时间从上到下。**周**显示七天。**列表**适合按姓名、日期或状态找某一个预约。
 
+<Where to="day" />
+
 ![按日查看的日历，每位员工一列](/images/zh/week.webp)
 
 1. **进行中**：深色表示客人现在在店里。
@@ -37,6 +39,8 @@ description: 按日、按周或用列表查看预约，修改时间、加时或�
 
 打开**日历**。点一个预约，右边会显示它的详情。
 
+<Where to="counter-calendar" />
+
 ![iPad 上的日历，打开了一个申请](/images/zh/app-calendar.webp)
 
 1. **日、周、列表**：同样的预约，三种看法。
@@ -46,7 +50,7 @@ description: 按日、按周或用列表查看预约，修改时间、加时或�
 
 ## 在手机上 {#phone}
 
-打开**日历**，再点一个预约。
+<Where to="phone-calendar" />
 
 <div class="phones">
 
@@ -67,5 +71,7 @@ description: 按日、按周或用列表查看预约，修改时间、加时或�
 ## 员工在自己的手机上 {#staff-phone}
 
 **我的日历**只显示自己的预约和房间。员工不能改时间或取消，这些由前台处理。
+
+<Where to="staff-calendar" />
 
 ![员工自己的日历](/images/zh/app-staff-calendar.webp){.phone}

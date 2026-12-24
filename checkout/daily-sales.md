@@ -8,6 +8,8 @@ description: "See what came in today or any day: revenue, tips, ways to pay and 
 
 **Sales** shows one day at a time.
 
+<Where to="sales" />
+
 ![The sales of one day, with totals, ways to pay, staff and every sale](/images/en/daily-sales.webp)
 
 1. **The day.** Go back a day, or press the date to choose one.
@@ -33,6 +35,8 @@ The day follows the time zone of your store. A voided sale stays in the list wit
 
 Open **Sales** and press **Show sales**. The numbers start covered, because customers can see the screen.
 
+<Where to="counter-sales" />
+
 ![The sales of the day on the iPad](/images/en/app-sales.webp)
 
 1. **Totals.** Takings, tips and the number of sales.
@@ -44,7 +48,7 @@ How customers paid is under **Reports › Day**. To print the day, use the web a
 
 ## On your phone {#phone}
 
-Open **More › Sales**.
+<Where to="phone-sales" />
 
 ![The sales of the day on the phone](/images/en/app-phone-sales.webp){.phone}
 

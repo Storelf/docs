@@ -12,6 +12,8 @@ description: "Prepare gift cards for Christmas, Mother’s Day and other busy da
 2. Make a [design](/gift-cards/sell-online#add-a-design) for the occasion, next to the one for every day.
 3. Choose amounts that match your services: if a 60-minute massage is $145, offer $145, not only $100 and $150.
 
+<Where to="gift-products" />
+
 ![Gift card designs, one for every day, one for a spa day and one for the season](/images/en/gift-products.webp)
 
 1. Add the new design.

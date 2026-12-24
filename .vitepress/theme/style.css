@@ -70,3 +70,15 @@ dialog.enlarged img { margin: auto; max-width: none; min-width: min(100vw, 1200p
 /* What works on which device: the headings stay whole on a phone. */
 .vp-doc .matrix th { word-break: keep-all; }
 @media (max-width: 760px) { .vp-doc .matrix :is(th, td) { font-size: 13px; padding: 8px 6px; } }
+
+/* Which part of Storelf the next picture shows, and the steps to get there. */
+.vp-doc .where { background: var(--vp-c-bg-soft); border-radius: 12px; margin: 20px 0; padding: 16px 20px; }
+.vp-doc .where .title { align-items: center; display: flex; flex-wrap: wrap; font-weight: 600; gap: 6px 10px; line-height: 1.5; margin: 0; }
+.vp-doc .where .place { background: #2f6e67; border-radius: 999px; color: #fff; font-size: 14px; padding: 3px 12px; text-decoration: none; }
+.vp-doc .where.storefront .place { background: #8a4b08; }
+.vp-doc .where:is(.counter, .phone, .staff) .place { background: #3d4f8f; }
+.vp-doc .where ol { counter-reset: step; list-style: none; margin: 10px 0 0; padding: 0; }
+.vp-doc .where li { counter-increment: step; display: flex; gap: 10px; line-height: 1.6; margin: 6px 0 0; }
+.vp-doc .where li::before { background: #c74a06; border-radius: 50%; color: #fff; content: counter(step); flex: none; font-size: 13px; font-weight: 700; height: 22px; line-height: 22px; margin-top: 2px; text-align: center; width: 22px; }
+.vp-doc .where img { margin: 14px 0 0; max-width: min(100%, 560px); }
+.vp-doc img.half { max-width: min(100%, 420px); }

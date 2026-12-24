@@ -8,6 +8,8 @@ description: 用一个账号打理几家门店：各自的营业时间、排班�
 
 ## 添加第二家
 
+<Where to="stores" />
+
 ![列表里的两家门店](/images/zh/stores.webp)
 
 1. 添加门店，填写地址和营业时间。

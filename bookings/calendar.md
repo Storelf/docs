@@ -8,6 +8,8 @@ description: See the day, week or a list of bookings, and move, extend or cancel
 
 **Bookings › Day** shows people side by side, with the hours going down. **Week** shows seven days. **List** is best for finding one booking by name, date or status.
 
+<Where to="day" />
+
 ![The day view, with a column for each person](/images/en/week.webp)
 
 1. **In progress.** Dark means the customer is here now.
@@ -37,6 +39,8 @@ The top of a booking says how it was made. Bookings from your links on Google sa
 
 Open **Calendar**. Press a booking, and its details open on the right.
 
+<Where to="counter-calendar" />
+
 ![The calendar of the app on an iPad, with a request open](/images/en/app-calendar.webp)
 
 1. **Day, Week, List.** The same bookings, three ways to look at them.
@@ -46,7 +50,7 @@ Open **Calendar**. Press a booking, and its details open on the right.
 
 ## On your phone {#phone}
 
-Open **Calendar**, then press a booking.
+<Where to="phone-calendar" />
 
 <div class="phones">
 
@@ -67,5 +71,7 @@ Open **Calendar**, then press a booking.
 ## Staff on their own phone {#staff-phone}
 
 **My calendar** shows only their own bookings, with the room. They cannot move or cancel one: that is for the front desk.
+
+<Where to="staff-calendar" />
 
 ![A staff member’s own calendar](/images/en/app-staff-calendar.webp){.phone}

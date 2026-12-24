@@ -8,6 +8,8 @@ description: 用收银台牌子和邮件收集评价，请满意的顾客去 Goo
 
 **评价**汇总顾客对店铺的反馈。
 
+<Where to="reviews" />
+
 ![评价页面，显示平均评分和最新的评价](/images/zh/reviews.webp)
 
 1. **平均评分**：旁边是邀请了多少人、多少人去了 Google。
@@ -16,6 +18,8 @@ description: 用收银台牌子和邮件收集评价，请满意的顾客去 Goo
 4. **设置**：顾客先看到什么。
 
 ## 设置
+
+<Where to="review-settings" />
 
 ![评价设置，两种邀请方式和收银台牌子](/images/zh/review-settings.webp)
 
@@ -39,6 +43,8 @@ description: 用收银台牌子和邮件收集评价，请满意的顾客去 Goo
 
 打开**评价**。店主和店长看得到，前台看不到。
 
+<Where to="counter-reviews" />
+
 ![iPad 上的评价，打开了一条希望联系的](/images/zh/app-reviews.webp)
 
 1. **评分**：平均分，以及每个星级有多少人。
@@ -47,7 +53,7 @@ description: 用收银台牌子和邮件收集评价，请满意的顾客去 Goo
 
 ## 在手机上 {#phone}
 
-打开**更多 › 评价**，再点一条。
+<Where to="phone-review" />
 
 ![手机上一条希望联系的评价](/images/zh/app-phone-review.webp){.phone}
 

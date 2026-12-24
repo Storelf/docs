@@ -16,6 +16,8 @@ description: 员工在店里共用的 Mac 或 iPad 上用 PIN 打卡，店长每
 
 ## 在 Mac 或 iPad 上打卡 {#mac-ipad}
 
+<Where to="counter-clock" />
+
 ![在 App 的锁定画面上打卡](/images/zh/app-clock-in.webp)
 
 1. **打卡**：在锁定画面上操作，不用解锁设备。
@@ -25,6 +27,8 @@ description: 员工在店里共用的 Mac 或 iPad 上用 PIN 打卡，店长每
 只能在店里的设备上打，所以没法在家打卡。
 
 ## 核对一周
+
+<Where to="timesheets" />
 
 ![一周的工时表，显示每个人的时间](/images/zh/timesheets.webp)
 
@@ -40,6 +44,8 @@ description: 员工在店里共用的 Mac 或 iPad 上用 PIN 打卡，店长每
 ## 员工在自己的手机上 {#staff-phone}
 
 **我的 › 我的班表**里有自己的工时。打卡只能在店里操作。
+
+<Where to="staff-hours" />
 
 ![员工这一周的工时](/images/zh/app-staff-worked.webp){.phone}
 

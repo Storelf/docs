@@ -19,6 +19,8 @@ This is the usual way: the sale, the invoice and the balance stay together.
 
 Under **Gift cards › Redeem** you look up a card or take an amount off without a sale.
 
+<Where to="gift-redeem" />
+
 ![Finding a gift card by number or QR code, with recent redemptions below](/images/en/gift-redeem.webp)
 
 1. **Card or order number.** Then press **Look up**.
@@ -40,6 +42,8 @@ Customers can do it themselves: **Check balance** is at the bottom of your store
 
 **At checkout**, press **Scan or enter** at the bottom of the bill. **On its own**, open **Gift cards**: the camera starts straight away, and a barcode scanner works too.
 
+<Where to="counter-redeem" />
+
 ![Typing the amount to redeem on the iPad](/images/en/app-gift-redeem.webp)
 
 1. **Amount.** What is left on the card is shown below it.
@@ -51,6 +55,8 @@ Typed the wrong amount? Press **Wrong amount?** straight after. The money goes b
 ## On your phone {#phone}
 
 At checkout, press the scan button at the top. On its own, open **More › Gift cards › Scan to redeem**.
+
+<Where to="phone-scan" />
 
 <div class="phones">
 

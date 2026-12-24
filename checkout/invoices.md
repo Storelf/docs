@@ -8,6 +8,8 @@ description: Print an A4 invoice or a receipt, send it by email or SMS, and void
 
 Every sale has an invoice. You find it right after checkout, and later under **Sales**.
 
+<Where to="sale" />
+
 ![A sale with its invoice, print buttons and the menu to void it](/images/en/sale.webp)
 
 1. **Print receipt.** 80 mm wide, for a receipt printer set up on your computer.
@@ -44,7 +46,7 @@ After a payment, **Print receipt** and **Send invoice** are on the screen. For a
 
 ## On your phone {#phone}
 
-Open **More › Sales**, then press a sale.
+<Where to="phone-sale" />
 
 <div class="phones">
 

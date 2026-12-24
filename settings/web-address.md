@@ -12,7 +12,9 @@ Your storefront has an address from us, which works from the first day. You can 
 
 You need a domain and access to its DNS settings, at the company where you bought it.
 
-1. Open **Settings › Web address** and press **Add a custom domain**.
+<Where to="web-address" />
+
+1. Press **Add a custom domain**.
 2. Type the address.
 3. Storelf shows the DNS record you need. Add it at your domain company, exactly as shown.
 4. Come back and verify. New DNS records can take a few minutes, sometimes some hours.

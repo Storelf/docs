@@ -8,6 +8,8 @@ description: 决定顾客可以提前多久预约、什么时候可以取消，�
 
 打开**设置 › 预约规则**。每家门店有自己的规则。
 
+<Where to="booking-rules" />
+
 ![一家门店的预约规则](/images/zh/booking-rules.webp)
 
 1. **设置在线预约**：还没开放网上预约的门店会显示这个按钮。

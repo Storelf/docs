@@ -10,9 +10,13 @@ Give your staff a share of every service they do. At the end of the day, Storelf
 
 ## 1. The share for everyone
 
-Open **Settings › Checkout settings** and type a percentage under **Staff commission**. Half for them and half for you is 50. Leave it empty if you pay no commission.
+<Where to="checkout-settings" />
+
+Type a percentage under **Staff commission**. Half for them and half for you is 50. Leave it empty if you pay no commission.
 
 ## 2. A different share for one person
+
+<Where to="staff-member" />
 
 ![The commission field on a staff profile](/images/en/commission-person.webp)
 
@@ -20,7 +24,7 @@ Open **Settings › Checkout settings** and type a percentage under **Staff comm
 
 ## 3. What to pay today
 
-Open **Sales › Staff pay**.
+<Where to="staff-pay" />
 
 ![Staff pay for a day, with services, revenue, rate, commission, tips and the amount to pay](/images/en/staff-pay.webp)
 
@@ -48,6 +52,8 @@ Only people who may see reports: owners and managers. Staff see their own earnin
 
 Open **Reports** and scroll down to **Staff pay**. The rates are set in the web admin.
 
+<Where to="counter-pay" />
+
 ![Staff pay for one day in the app](/images/en/app-staff-pay.webp)
 
 1. **The day.** Go back or forward, or press the date.
@@ -60,6 +66,8 @@ Open **Reports** and scroll down to **Staff pay**. The rates are set in the web 
 ## Staff on their own phone {#staff-phone}
 
 Staff see only their own earnings, never anyone else’s.
+
+<Where to="staff-earnings" />
 
 ![A staff member’s earnings of the week](/images/en/app-staff-earnings.webp){.phone}
 

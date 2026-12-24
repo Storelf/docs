@@ -4,9 +4,11 @@ description: What customers see when they book on your storefront, and how to pu
 
 # Online booking page
 
-<Devices />
+<Devices on="storefront" />
 
 Your storefront has a booking page that is open day and night. Customers do not need an account.
+
+<Where to="book" />
 
 <div class="phones">
 
@@ -30,7 +32,7 @@ The address is your storefront followed by `/book`. Put it on your website, in y
 
 ## Let people book from Google
 
-Open **Settings › Booking rules** and scroll to **Booking links for Google**.
+<Where to="google-links" />
 
 ![Booking links for the whole store, each store and each service, with copy buttons](/images/en/google-links.webp)
 

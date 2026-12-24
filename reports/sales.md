@@ -8,6 +8,8 @@ description: Choose any dates and see what you sold, how customers paid, and whi
 
 **Reports › Sales** adds up any number of days. For one day, use [Sales](/checkout/daily-sales).
 
+<Where to="reports" />
+
 ![The sales report for this month with revenue, a chart by day, ways to pay and what was sold](/images/en/report.webp)
 
 1. **The dates.** Today, this week, this month, last month, this year, or any two dates. With several stores, choose one or all.
@@ -32,7 +34,7 @@ Owners and managers. Voided sales are never in the totals: they are listed separ
 
 ## On Mac and iPad {#mac-ipad}
 
-Open **Reports** and press **Show reports**.
+<Where to="counter-reports" />
 
 ![Reports on the iPad for one month](/images/en/app-reports.webp)
 
@@ -44,7 +46,7 @@ To choose two dates or download a CSV, use the web admin.
 
 ## On your phone {#phone}
 
-Open **More › Reports**.
+<Where to="phone-reports" />
 
 ![Reports on the phone](/images/en/app-phone-reports.webp){.phone}
 

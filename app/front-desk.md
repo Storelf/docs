@@ -8,6 +8,8 @@ One device at the counter, used by everyone, with each action under the right na
 
 ## A PIN for each person
 
+<Where to="counter-lock" />
+
 ![The lock screen, where a person chooses their name and types a PIN](/images/en/app-pin.webp)
 
 1. **Choose your name.** Someone without a PIN is grey.
@@ -20,6 +22,8 @@ Five wrong PINs lock that person for 15 minutes. If you forget yours, ask the ow
 
 ## Set up the device
 
+<Where to="counter-settings" />
+
 ![The settings of the app with the device name, PIN and locking](/images/en/app-settings.webp)
 
 1. **This iPad.** Give it a name you recognise in the [activity log](/settings/activity-log).
@@ -29,6 +33,8 @@ Five wrong PINs lock that person for 15 minutes. If you forget yours, ask the ow
 5. **PINs.** The owner sets them for the team. Easy ones such as 1234 are refused.
 
 ## Customers can see the screen
+
+<Where to="counter-hidden" />
 
 ![The customer list, blurred until someone presses to show it](/images/en/app-hidden.webp)
 

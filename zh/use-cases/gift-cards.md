@@ -12,6 +12,8 @@ description: 为圣诞节、母亲节等旺季准备礼品卡：卡面、面额�
 2. 除了日常款，再做一款节日[卡面](/zh/gift-cards/sell-online#添加卡面)。
 3. 面额要配合你的服务：60 分钟按摩是 $145，就提供 $145，不要只有 $100 和 $150。
 
+<Where to="gift-products" />
+
 ![礼品卡卡面：日常款、水疗款和节日款](/images/zh/gift-products.webp)
 
 1. 添加新卡面。

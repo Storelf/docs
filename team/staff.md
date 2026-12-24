@@ -8,6 +8,8 @@ description: Add the people who do the work, choose their services, and give the
 
 **Services & team › Team** lists the people who do the work.
 
+<Where to="team-more" />
+
 ![The team list with services, commission and access, and the menu of one person](/images/en/team.webp)
 
 1. **Add team member.** A name is enough. An email is only needed to sign in.

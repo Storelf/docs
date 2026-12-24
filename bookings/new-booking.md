@@ -8,6 +8,8 @@ description: Register a phone booking or a walk-in, take the payment in the same
 
 Press **New booking** on the Today page. The form is the same for someone on the phone and someone at the door.
 
+<Where to="new-booking" />
+
 ![The new booking form with service, team member, time, payment and customer](/images/en/booking-new.webp)
 
 1. **Service.** Pick one. With many services, type a name or a number of minutes.
@@ -40,6 +42,8 @@ On a busy day you can register someone afterwards. Press the time they started o
 
 Press **Walk-in** on Today, or **New booking** at the top right.
 
+<Where to="counter-new" />
+
 ![The walk-in form of the app on an iPad](/images/en/app-new-booking.webp)
 
 1. **Service.** Pick what they came for.
@@ -53,6 +57,8 @@ The app saves the booking first. Take the payment from the booking, or later und
 ## On your phone {#phone}
 
 Press **+** at the top of Today or the calendar.
+
+<Where to="phone-new" />
 
 ![The walk-in form on the phone](/images/en/app-phone-walk-in.webp){.phone}
 

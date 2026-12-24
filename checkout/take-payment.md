@@ -8,6 +8,8 @@ description: "Take a payment at the counter: choose who did the service, what it
 
 Open **Checkout**. For someone with a booking, open the booking and press **Check out** instead: the service, person, price and customer are filled in.
 
+<Where to="checkout" />
+
 ![The checkout page with people and services on the left and the sale on the right](/images/en/checkout.webp)
 
 1. **Who did it.** Choose the person first. Tips and commission go to them. Use **No staff** if it does not matter.
@@ -43,6 +45,8 @@ The sale opens with its invoice. Print it, or send it by email or SMS: see [Invo
 
 Open **Checkout**, or press **Take payment** on a booking.
 
+<Where to="counter-checkout" />
+
 ![Checkout on the iPad with a changed price and a gift card](/images/en/app-checkout.webp)
 
 1. **Who did it.** Choose the person.
@@ -54,6 +58,8 @@ Open **Checkout**, or press **Take payment** on a booking.
 If the internet drops while you take a payment, press **Try again**. It is not recorded twice.
 
 ## On your phone {#phone}
+
+<Where to="phone-checkout" />
 
 <div class="phones">
 

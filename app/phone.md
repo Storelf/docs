@@ -19,11 +19,13 @@ For owners and managers who are not at the front desk. Answer requests, take pay
 
 **Search** finds customers, bookings, gift cards and sales at once. Try a name, the end of a phone number or a card number.
 
+<Where to="phone-search" />
+
 ![Searching for a name shows the customer, a booking, a gift card and a sale](/images/en/app-phone-search.webp){.phone}
 
 ## Fewer notifications
 
-Open **More › Settings**.
+<Where to="phone-settings" />
 
 ![The settings of the app with a switch for each kind of notification](/images/en/app-phone-settings.webp){.phone}
 

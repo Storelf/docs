@@ -6,7 +6,7 @@ description: Add services with lengths, prices and short codes, choose who does 
 
 <Devices />
 
-Open **Services & team**.
+<Where to="services" />
 
 ![The list of services with length, people and price](/images/en/services.webp)
 

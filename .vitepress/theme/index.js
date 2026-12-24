@@ -1,6 +1,7 @@
 import DefaultTheme from 'vitepress/theme'
 import { onBeforeUnmount, onMounted } from 'vue'
 import Devices from './Devices.js'
+import Where from './Where.js'
 import './style.css'
 
 // Desktop pictures are small on a phone: a tap shows them in full, and they can be scrolled.
@@ -23,6 +24,7 @@ export default {
   extends: DefaultTheme,
   enhanceApp({ app }) {
     app.component('Devices', Devices)
+    app.component('Where', Where)
   },
   setup() {
     onMounted(() => document.addEventListener('click', enlarge))

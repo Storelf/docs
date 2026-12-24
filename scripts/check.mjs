@@ -2,11 +2,13 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { sections } from '../.vitepress/pages.mjs'
+import { directions, where } from '../.vitepress/where.mjs'
 import appPictures from './app-pictures.mjs'
 import pictures from './pictures.mjs'
 
 const root = resolve(import.meta.dirname, '..')
 const problems = []
+const ways = new Set()
 const anchors = { counter: 'mac-ipad', phone: 'phone', staff: 'staff-phone' }
 const files = readdirSync(root, { recursive: true }).filter(file => file.endsWith('.md') && !/^(node_modules|\.vitepress|public)/.test(file) && file !== 'README.md')
 const listed = new Set(['index.md', ...sections.flatMap(({ pages }) => pages.map(([path]) => `${path}${path.endsWith('/') ? 'index' : ''}.md`))])
@@ -42,6 +44,24 @@ for (const file of files) {
     for (const [name, anchor] of Object.entries(anchors)) if (on.split(' ').includes(name) !== source.includes(`{#${anchor}}`)) add(`${anchor}: the list of devices and the sections differ`)
     if (chinese && !readFileSync(join(root, page), 'utf8').includes(tag)) add('other devices than the English page')
   }
+  // Before each picture stands which part of Storelf it shows and what to press to get there.
+  const found = /^<Where to="([\w-]+)"( again)? \/>$/gm
+  const shows = [...source.matchAll(found)]
+  if (page !== 'start/find.md') source.split('\n\n').forEach((part, index, parts) => {
+    const inside = parts.slice(0, index).findLast(before => /^<\/?div/.test(before))?.startsWith('<div class="phones">')
+    if ((part.startsWith('<div class="phones">') || (part.startsWith('![') && !inside)) && !parts[index - 1].startsWith('<Where ')) add(`does not say how to get to: ${part.slice(0, 80)}`)
+  })
+  const seen = new Set()
+  for (const [, name, again] of shows) {
+    if (!where[name]) { add(`no way to ${name} in .vitepress/where.mjs`); continue }
+    const { picture } = directions(name, chinese)
+    if (!picture) continue
+    if (!existsSync(join(root, 'public', picture))) add(`no such picture: ${picture}`)
+    if (!again === seen.has(picture)) add(`${name}: ${again ? 'its way is not shown on this page yet' : 'its way is already shown on this page, add "again"'}`)
+    seen.add(picture)
+    ways.add(where[name].route)
+  }
+  if (chinese && shows.join() !== [...readFileSync(join(root, page), 'utf8').matchAll(found)].join()) add('other ways than the English page')
   // Every number in a picture is explained in the list right under it. Phone screens side by side share one list.
   const blocks = source.split(/(<div class="phones">[\s\S]*?<\/div>)/).flatMap(part => (part.startsWith('<div') ? [part] : part.split(/(!\[[^\]]*\]\([^)]*\))/)))
   blocks.forEach((block, index) => {
@@ -49,11 +69,12 @@ for (const file of files) {
     if (!shown.length) return
     for (const [, alt, name] of shown) if (!alt) add(`${name} has no description for people who cannot see it`)
     const numbers = shown.reduce((sum, [, , name]) => sum + marks(name), 0)
-    const explained = (blocks[index + 1] || '').match(/^(?:\{\.phone\})?\s*((?:\d+\. .+\n)+)/)?.[1].trim().split('\n').length || 0
+    const explained = (blocks[index + 1] || '').match(/^(?:\{\.\w+\})?\s*((?:\d+\. .+\n)+)/)?.[1].trim().split('\n').length || 0
     if (numbers && numbers !== explained) add(`${shown.map(([, , name]) => name).join(', ')}: ${numbers} numbers, ${explained} explained`)
   })
 }
 const used = new Set(files.flatMap(file => [...readFileSync(join(root, file), 'utf8').matchAll(/\/images\/\w+\/([\w-]+)\.webp/g)].map(match => match[1])))
+for (const route of ways) used.add(`to-${route}`)
 for (const name of [...Object.keys(pictures), ...Object.keys(appPictures)]) if (!used.has(name)) problems.push(`picture ${name} is not used`)
 if (existsSync(join(root, '.vitepress/dist'))) for (const file of files) {
   const built = path => join(root, '.vitepress/dist', path)

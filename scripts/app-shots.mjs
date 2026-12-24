@@ -1,5 +1,5 @@
 // Numbers the screens the app saved and puts them with the other pictures:
-// node scripts/app-shots.mjs FOLDER   with FOLDER/{en,zh-Hans}/{pad,pad-pin,pad-private,phone,phone-staff}/*.png
+// node scripts/app-shots.mjs FOLDER [NAMES]   with FOLDER/{en,zh-Hans}/{pad,pad-pin,pad-private,phone,phone-staff}/*.png
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { join, resolve } from 'node:path'
@@ -10,6 +10,7 @@ const { chromium } = createRequire(join(resolve(root, process.env.STORELF_PRODUC
 const browser = await chromium.launch({ channel: 'chrome' }).catch(() => chromium.launch())
 const page = await browser.newPage()
 for (const [language, folder] of [['en', 'en'], ['zh', 'zh-Hans']]) for (const [name, { zh, ...base }] of Object.entries(pictures)) {
+  if (process.argv[3] && !process.argv.slice(3).includes(name)) continue
   const picture = language === 'zh' ? { ...base, ...zh } : base
   const png = readFileSync(join(process.argv[2], folder, `${picture.file}.png`)).toString('base64')
   const data = await page.evaluate(async ({ png, crop, marks = [], first = 1, phone }) => {

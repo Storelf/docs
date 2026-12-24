@@ -8,6 +8,8 @@ description: "Run several stores from one account: their own hours, roster and r
 
 ## Add the second store
 
+<Where to="stores" />
+
 ![Two stores in the list](/images/en/stores.webp)
 
 1. Add it with its address and hours.

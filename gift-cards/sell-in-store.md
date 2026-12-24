@@ -6,7 +6,7 @@ description: Sell an e-gift card or a printed gift card at the counter for cash 
 
 <Devices on="counter phone" />
 
-Open **Checkout** and choose **Sell a gift card**.
+<Where to="sell-gift-card" />
 
 ![Selling an e-gift card at the counter for $100 by EFTPOS](/images/en/gift-sell.webp)
 
@@ -35,6 +35,8 @@ Open the sale and [void it](/checkout/invoices#void-a-sale). An unused printed c
 
 Press **Sell a gift card** in Checkout or under **Gift cards**.
 
+<Where to="counter-sell-card" />
+
 ![Selling a gift card on the iPad](/images/en/app-gift-sell.webp)
 
 1. **E-gift card or printed card.** For a printed card, scan it or type the number on the back.
@@ -45,7 +47,7 @@ Press **Sell a gift card** in Checkout or under **Gift cards**.
 
 ## On your phone {#phone}
 
-Open **More › Gift cards › Sell a gift card**.
+<Where to="phone-sell-card" />
 
 ![Selling a gift card on the phone](/images/en/app-phone-gift-sell.webp){.phone}
 

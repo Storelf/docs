@@ -8,6 +8,8 @@ description: See who changed what in your store, when, and on which device.
 
 **Settings › Activity log** answers questions such as “Who moved this booking?” or “Who changed the price?”
 
+<Where to="activity" />
+
 ![The activity log with changes, the person, the device and the time](/images/en/activity.webp)
 
 1. **Everyone.** Show only one person.
@@ -36,7 +38,7 @@ Nobody can change or delete a line. To see the log, a role needs access to setti
 
 ## On your phone {#phone}
 
-Open **More › Settings › Activity log**.
+<Where to="phone-activity" />
 
 ![The activity log on the phone](/images/en/app-phone-activity.webp){.phone}
 

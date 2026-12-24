@@ -4,9 +4,11 @@ description: Upload your logo, pick a colour, choose a picture and write the tex
 
 # Storefront and logo
 
-<Devices />
+<Devices on="storefront" />
 
 Your storefront is the website where customers book and buy gift cards. It is ready as soon as you have a service. Make it yours with a logo, a colour and one good picture.
+
+<Where to="storefront" />
 
 ![A finished storefront with logo, picture, services and gift cards](/images/en/storefront.webp)
 
@@ -18,7 +20,9 @@ Your storefront is the website where customers book and buy gift cards. It is re
 
 ## Logo
 
-Open **Settings › Logos** and upload an image of up to 1500 × 1500 pixels. A wide logo with a clear background looks best. It is on your website, in emails and on invoices.
+<Where to="logos" />
+
+Upload an image of up to 1500 × 1500 pixels. A wide logo with a clear background looks best. It is on your website, in emails and on invoices.
 
 - **Dark mode logo.** A light version for people who use a dark screen. Without one, the normal logo is used.
 - **Favicon.** The small picture in the browser tab. Use a simple, square mark.
@@ -26,6 +30,8 @@ Open **Settings › Logos** and upload an image of up to 1500 × 1500 pixels. A 
 ## Colours
 
 Open **Settings › Appearance**. The preview on the right changes as you do.
+
+<Where to="appearance" />
 
 ![The appearance page with colours on the left and a live preview on the right](/images/en/appearance.webp)
 

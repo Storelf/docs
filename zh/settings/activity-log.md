@@ -8,6 +8,8 @@ description: 查看谁在什么时候、用哪台设备修改了什么。
 
 **设置 › 操作记录**能回答「这个预约是谁改的？」「谁改了价格？」这样的问题。
 
+<Where to="activity" />
+
 ![操作记录，显示改了什么、谁改的、用什么设备和时间](/images/zh/activity.webp)
 
 1. **所有人**：只看某一个人。
@@ -36,7 +38,7 @@ description: 查看谁在什么时候、用哪台设备修改了什么。
 
 ## 在手机上 {#phone}
 
-打开**更多 › 设置 › 操作记录**。
+<Where to="phone-activity" />
 
 ![手机上的操作记录](/images/zh/app-phone-activity.webp){.phone}
 

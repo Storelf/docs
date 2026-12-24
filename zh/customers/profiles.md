@@ -8,6 +8,8 @@ description: 查找顾客，查看到店次数、预约、礼品卡和积分，�
 
 有人在网上预约、购买礼品卡，或在店里留下邮箱或手机时，会自动建立资料。
 
+<Where to="customers" />
+
 ![顾客列表，显示等级、到店次数和最近到店日期](/images/zh/customers.webp)
 
 1. **添加顾客**：填写姓名，再加手机或邮箱。
@@ -15,6 +17,8 @@ description: 查找顾客，查看到店次数、预约、礼品卡和积分，�
 3. **积分**：谁有积分、什么时候过期，见[会员和积分](/zh/customers/membership)。
 
 ## 一位顾客
+
+<Where to="customer" again />
 
 ![一位顾客的资料，包括到店次数、预约、联系方式和会员资格](/images/zh/customer.webp)
 
@@ -36,7 +40,7 @@ description: 查找顾客，查看到店次数、预约、礼品卡和积分，�
 
 ## 在 Mac 和 iPad 上 {#mac-ipad}
 
-打开**顾客**，点**显示顾客**。
+<Where to="counter-customers" />
 
 ![iPad 上的顾客列表，打开了一位顾客](/images/zh/app-customers.webp)
 
@@ -48,6 +52,8 @@ description: 查找顾客，查看到店次数、预约、礼品卡和积分，�
 ## 在手机上 {#phone}
 
 打开**更多 › 顾客**，或用**搜索**。
+
+<Where to="phone-customer" />
 
 ![手机上的顾客资料](/images/zh/app-phone-customer.webp){.phone}
 

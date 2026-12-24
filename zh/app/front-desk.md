@@ -8,6 +8,8 @@ description: "在前台共用一台 Mac 或 iPad：每人用自己的 PIN、自�
 
 ## 每人一个 PIN
 
+<Where to="counter-lock" />
+
 ![锁定画面，选择名字并输入 PIN](/images/zh/app-pin.webp)
 
 1. **选你的名字**：灰色的人还没有 PIN。
@@ -20,6 +22,8 @@ description: "在前台共用一台 Mac 或 iPad：每人用自己的 PIN、自�
 
 ## 设置这台设备
 
+<Where to="counter-settings" />
+
 ![App 的设置，包括设备名称、PIN 和自动锁定](/images/zh/app-settings.webp)
 
 1. **这台 iPad**：起一个在[操作记录](/zh/settings/activity-log)里认得出的名字。
@@ -29,6 +33,8 @@ description: "在前台共用一台 Mac 或 iPad：每人用自己的 PIN、自�
 5. **PIN**：由店主给团队设置。1234 这类太简单的不能用。
 
 ## 顾客看得到屏幕
+
+<Where to="counter-hidden" />
 
 ![顾客列表默认模糊，点了才显示](/images/zh/app-hidden.webp)
 

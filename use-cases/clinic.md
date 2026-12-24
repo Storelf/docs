@@ -17,6 +17,8 @@ description: "A clinic that takes health funds: confirm bookings yourself, recor
 
 The request appears on the home page and the Today page, with the time you have to answer. Approve it, or suggest another time.
 
+<Where to="request" />
+
 ![A booking request at the clinic](/images/en/booking-request.webp)
 
 1. Answer before this time.

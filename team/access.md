@@ -8,6 +8,8 @@ description: Invite managers and front desk staff to the admin, choose a role, a
 
 **Settings › Admin access** shows who can sign in and what they can do. Only the owner can change it.
 
+<Where to="access" />
+
 ![The people with admin access and the roles](/images/en/access.webp)
 
 1. **Add.** Invite someone by email and choose a role.

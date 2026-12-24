@@ -8,6 +8,8 @@ description: Set up membership tiers, give points at checkout, offer rewards, an
 
 Regulars earn points when they pay and move up a tier as they spend more. Open **Settings › Membership tiers**.
 
+<Where to="tiers" />
+
 ![Membership tiers, the rules for points and the rewards](/images/en/tiers.webp)
 
 1. **A tier.** From how much spent, how fast points grow, and what the member gets.
@@ -38,6 +40,8 @@ The benefit is a note for your team and the member. It does not change prices by
 ## On Mac and iPad {#mac-ipad}
 
 Open a customer and press **Adjust points**. Tiers and rewards are set in the web admin.
+
+<Where to="counter-points" />
 
 ![Adjusting points in the app](/images/en/app-points.webp)
 

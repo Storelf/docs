@@ -20,6 +20,8 @@ description: 修改 App 语言、切换店铺、退出登录，或删除你的 S
 
 可以在 App 里操作：**设置 › 删除账号**。
 
+<Where to="phone-delete" />
+
 ![删除账号之前的确认](/images/zh/app-remove.webp){.phone}
 
 - 你的邮箱、头像和所有店铺的权限会被移除，无法恢复。

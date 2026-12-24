@@ -3,6 +3,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { dirname, join } from 'node:path'
 import { defineConfig } from 'vitepress'
 import { sections } from './pages.mjs'
+import { directions } from './where.mjs'
 
 const hostname = 'https://docs.storelf.com'
 const locales = {
@@ -132,6 +133,10 @@ async function writeMarkdown(siteConfig, path) {
       ...features.map(({ title, link, details }) => `- [${title}](${link}): ${details}`),
     ].join('\n')
   }
+  body = body.replace(/^<Where to="([\w-]+)"[^>]*>$/gm, (_, name) => {
+    const { chip, title, steps } = directions(name, path.startsWith('zh/'))
+    return `**${chip}** · ${title}\n\n${steps.map((step, index) => `${index + 1}. ${step}`).join('\n')}`
+  })
   await mkdir(dirname(outputPath), { recursive: true })
   await writeFile(outputPath, `> [${locale.sourceLabel}](${pageUrl(path)})\n\n${body}\n`)
 }

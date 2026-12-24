@@ -8,6 +8,8 @@ description: 查看今天或任何一天的营业额、小费、付款方式和�
 
 **销售**一次显示一天。
 
+<Where to="sales" />
+
 ![某一天的销售，包括合计、付款方式、员工和每一单](/images/zh/daily-sales.webp)
 
 1. **日期**：往前一天，或点日期来选。
@@ -33,6 +35,8 @@ description: 查看今天或任何一天的营业额、小费、付款方式和�
 
 打开**销售**，点**显示销售**。因为顾客看得到屏幕，数字一开始是遮住的。
 
+<Where to="counter-sales" />
+
 ![iPad 上的当天销售](/images/zh/app-sales.webp)
 
 1. **合计**：营业额、小费和单数。
@@ -44,7 +48,7 @@ description: 查看今天或任何一天的营业额、小费、付款方式和�
 
 ## 在手机上 {#phone}
 
-打开**更多 › 销售**。
+<Where to="phone-sales" />
 
 ![手机上的当天销售](/images/zh/app-phone-sales.webp){.phone}
 

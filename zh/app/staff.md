@@ -14,6 +14,8 @@ description: 员工在 Storelf App 里能看到自己的预约、班表、收入
 | 看自己的工时 | [打卡和工时](/zh/team/timesheets#staff-phone) |
 | 看自己的收入 | [分成和员工薪水](/zh/team/pay#staff-phone) |
 
+<Where to="staff-me" />
+
 ![员工「我的」页面，有班表、休假和设置](/images/zh/app-staff-me.webp){.phone}
 
 ## 邀请员工

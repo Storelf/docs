@@ -8,6 +8,8 @@ description: "Run the day from the Today page: see who is free, answer requests,
 
 **Bookings › Today** is the page to keep open at the front desk. Each person has a line, time runs from left to right, and the red line is now. It updates by itself every 30 seconds.
 
+<Where to="bookings" />
+
 ![The Today page: one line for each person, with bookings along the day](/images/en/today.webp)
 
 1. **Today, Day, Week, List.** The same bookings, four ways to look at them.
@@ -22,6 +24,8 @@ description: "Run the day from the Today page: see who is free, answer requests,
 
 When you confirm bookings yourself, a new online booking comes in as a request.
 
+<Where to="request" again />
+
 ![A booking request with the time to answer by, and buttons to approve, decline or change the time](/images/en/booking-request.webp)
 
 1. **Answer by.** After this time the request lapses and the time is free again.
@@ -32,6 +36,8 @@ When you confirm bookings yourself, a new online booking comes in as a request.
 To skip this step, let Storelf confirm bookings for you: see [Booking rules](/bookings/rules).
 
 ## Work with a booking
+
+<Where to="booking" again />
 
 ![A confirmed booking with its actions: check out, mark arrived, no-show, change time, add time and notes](/images/en/booking-details.webp)
 
@@ -45,6 +51,8 @@ To skip this step, let Storelf confirm bookings for you: see [Booking rules](/bo
 ## Someone is filling in today
 
 Press **Add someone for today**. Choose a person you already have, or type a new name.
+
+<Where to="staff-today" again />
 
 ![The form to add a person for today, with the services they can do and their hours](/images/en/staff-today.webp)
 
@@ -63,6 +71,8 @@ Press their name and change today’s hours. If they still have a booking after 
 
 **Today** opens first in the app. The lines are the same as in the web admin, with what needs you now on the right.
 
+<Where to="counter-today" />
+
 ![The Today screen of the app on an iPad](/images/en/app-today.webp)
 
 1. **Walk-in.** Says who is free, and for how long.
@@ -75,6 +85,8 @@ To add someone who is filling in, use the web admin.
 
 ## On your phone {#phone}
 
+<Where to="phone-today" />
+
 ![Today on the phone, with a request and a customer who has to pay](/images/en/app-phone-today.webp){.phone}
 
 1. **Requests come first.** Accept or decline with one press.
@@ -83,6 +95,8 @@ To add someone who is filling in, use the web admin.
 Below are all the bookings of the day. Press one to open it.
 
 ## Staff on their own phone {#staff-phone}
+
+<Where to="staff-today-phone" />
 
 ![A staff member’s day with the next customer and today’s hours](/images/en/app-staff-today.webp){.phone}
 

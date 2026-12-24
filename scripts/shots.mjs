@@ -21,6 +21,8 @@ const own = 'button.w-3.h-24, img + span[class*="text-[0.5rem]"]'
 const locales = { en: 'en-AU', zh: 'zh-CN' }
 const views = {
   desktop: { viewport: { width: 1180, height: 820 }, deviceScaleFactor: 2 },
+  // Small, so that the words of the menus can be read on a phone.
+  way: { viewport: { width: 860, height: 620 }, deviceScaleFactor: 2 },
   phone: { viewport: { width: 390, height: 780 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true },
 }
 
@@ -39,7 +41,7 @@ function annotate({ boxes, first }) {
   for (const [index, { x, y, width, height, side }] of boxes.entries()) {
     const ring = document.createElement('div')
     ring.style.cssText = `position:absolute;left:${x - 5}px;top:${y - 5}px;width:${width + 10}px;height:${height + 10}px;box-sizing:border-box;border:2.5px solid #e8590c;border-radius:${Math.min(16, height / 2 + 5)}px`
-    const at = { left: [x - 12, y + height / 2], right: [x + width + 5, y + height / 2], top: [x + width / 2, y - 5], corner: [x - 6, y - 6] }[side]
+    const at = { left: [x - 12, y + height / 2], right: [x + width + 5, y + height / 2], top: [x + width / 2, y - 5], bottom: [x + width / 2, y + height + 5], corner: [x - 6, y - 6] }[side]
     const badge = document.createElement('div')
     badge.textContent = first + index
     badge.style.cssText = `position:absolute;left:${at[0] - 13}px;top:${at[1] - 13}px;width:26px;height:26px;box-sizing:border-box;border:2px solid #fff;border-radius:50%;background:#e8590c;color:#fff;font:700 14px/22px system-ui,sans-serif;text-align:center;box-shadow:0 1px 4px #0005`
@@ -162,6 +164,7 @@ async function take(name, picture, language, again = true) {
     const file = join(root, 'public/images', language, `${name}.webp`)
     mkdirSync(join(file, '..'), { recursive: true })
     const image = await webp(await page.screenshot({ clip }))
+    await picture.after?.(tools)
     writeFileSync(file, image)
     console.log(`${language} ${name}  ${Math.round(clip.width)}×${Math.round(clip.height)}  ${Math.round(image.length / 1024)} KB`)
   } catch (error) {

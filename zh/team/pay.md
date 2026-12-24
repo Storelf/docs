@@ -10,9 +10,13 @@ description: 设置员工的分成比例，每天收工时就知道该付每个�
 
 ## 1. 全店的比例
 
-打开**设置 › 收款设置**，在**员工分成**填一个百分比。员工和你对半分就填 50。不发分成就留空。
+<Where to="checkout-settings" />
+
+在**员工分成**填一个百分比。员工和你对半分就填 50。不发分成就留空。
 
 ## 2. 某个人的比例不同
+
+<Where to="staff-member" />
 
 ![员工资料里的分成比例](/images/zh/commission-person.webp)
 
@@ -20,7 +24,7 @@ description: 设置员工的分成比例，每天收工时就知道该付每个�
 
 ## 3. 今天该付多少
 
-打开**销售 › 员工薪水**。
+<Where to="staff-pay" />
 
 ![某一天的员工薪水，包括服务单数、营业额、比例、分成、小费和应发金额](/images/zh/staff-pay.webp)
 
@@ -48,6 +52,8 @@ description: 设置员工的分成比例，每天收工时就知道该付每个�
 
 打开**报表**，往下找到**员工薪水**。比例在网页后台设置。
 
+<Where to="counter-pay" />
+
 ![App 里某一天的员工薪水](/images/zh/app-staff-pay.webp)
 
 1. **日期**：前后翻，或点日期来选。
@@ -60,6 +66,8 @@ description: 设置员工的分成比例，每天收工时就知道该付每个�
 ## 员工在自己的手机上 {#staff-phone}
 
 员工只看得到自己的收入，看不到别人的。
+
+<Where to="staff-earnings" />
 
 ![员工这一周的收入](/images/zh/app-staff-earnings.webp){.phone}
 

@@ -6,6 +6,8 @@ description: Change a price with a reason, split a payment between cash, EFTPOS 
 
 <Devices on="counter phone" />
 
+<Where to="bill" />
+
 ![A sale with a changed price and its reason, paid partly in cash and partly by EFTPOS](/images/en/checkout-split.webp)
 
 1. **Price.** Type another price.
@@ -24,6 +26,8 @@ If a gift card does not cover everything, Storelf takes what is on the card and 
 
 Tips are off until you turn them on.
 
+<Where to="checkout-settings" />
+
 ![Checkout settings: tips, staff commission and health funds](/images/en/checkout-settings.webp)
 
 1. **Take tips at checkout.** Adds a tip field for each person on the sale.
@@ -36,6 +40,8 @@ A tip belongs to the person it is for, in full. It is not part of your revenue, 
 
 Press a line on the bill to change its price.
 
+<Where to="counter-price" />
+
 ![Changing a price on the iPad, with the reason](/images/en/app-price.webp)
 
 1. **Who did it.** You can change the person here too.
@@ -45,6 +51,8 @@ Press a line on the bill to change its price.
 For a tip, press **Add** next to **Tip**. To pay in parts, press **Other**, choose a way and type how much of it.
 
 ## On your phone {#phone}
+
+<Where to="phone-bill" />
 
 <div class="phones">
 

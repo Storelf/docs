@@ -8,6 +8,8 @@ description: "Find a sold gift card and help the customer: send it again, reissu
 
 **Gift cards › Orders** lists every card you have sold, online and in store.
 
+<Where to="gift-orders" />
+
 ![Gift card orders with the total sold and what is left on each card](/images/en/gift-orders.webp)
 
 1. **The totals.** What you sold, how many, and how much was redeemed this month.
@@ -16,6 +18,8 @@ description: "Find a sold gift card and help the customer: send it again, reissu
 4. **More.** Open the card, or see who has looked at it.
 
 ## One card
+
+<Where to="gift-card" again />
 
 ![The details of a gift card: balance, buyer, recipient and activity](/images/en/gift-card.webp)
 
@@ -41,6 +45,8 @@ A refund made here also takes the balance off the card. If you refund in Stripe,
 ## On your phone {#phone}
 
 Open **More › Gift cards**. You can look after a card here just like in the web admin: reissue, freeze, refund and reverse, always with a reason.
+
+<Where to="phone-gift-cards" />
 
 <div class="phones">
 

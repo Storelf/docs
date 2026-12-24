@@ -6,7 +6,7 @@ description: 在收银台卖电子礼品卡或实体卡，收现金或 EFTPOS，
 
 <Devices on="counter phone" />
 
-打开**收款**，选择**卖礼品卡**。
+<Where to="sell-gift-card" />
 
 ![在收银台卖一张 $100 的电子礼品卡，用 EFTPOS 付款](/images/zh/gift-sell.webp)
 
@@ -35,6 +35,8 @@ description: 在收银台卖电子礼品卡或实体卡，收现金或 EFTPOS，
 
 在**收款**或**礼品卡**里点**出售礼品卡**。
 
+<Where to="counter-sell-card" />
+
 ![在 iPad 上卖礼品卡](/images/zh/app-gift-sell.webp)
 
 1. **电子卡或实体卡**：实体卡要扫码，或输入卡背面的号码。
@@ -45,7 +47,7 @@ description: 在收银台卖电子礼品卡或实体卡，收现金或 EFTPOS，
 
 ## 在手机上 {#phone}
 
-打开**更多 › 礼品卡 › 出售礼品卡**。
+<Where to="phone-sell-card" />
 
 ![在手机上卖礼品卡](/images/zh/app-phone-gift-sell.webp){.phone}
 

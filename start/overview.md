@@ -19,6 +19,8 @@ Storelf runs the everyday work of a store that takes bookings: the calendar, the
 
 You work in the admin, in any web browser. The home page shows what needs you now, then the numbers of the day.
 
+<Where to="home" />
+
 ![The home page of the admin, with booking requests at the top and today’s numbers below](/images/en/home.webp)
 
 1. **The menu.** Every part of the store. People only see what their role allows.
@@ -29,6 +31,8 @@ You work in the admin, in any web browser. The home page shows what needs you no
 6. **Hide amounts.** Covers the money on the screen when a customer can see it.
 
 ## Three ways in
+
+[Where everything is](/start/find) shows how to open each of them and where their menus are.
 
 - **The admin** in your web browser, for owners, managers and the front desk.
 - **Your storefront**, the website where customers book and buy gift cards. It is part of Storelf: see [Storefront and logo](/settings/storefront).

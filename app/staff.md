@@ -14,6 +14,8 @@ Your staff see their own day on their own phone. They never see anyone else’s 
 | See what they worked | [Clocking in and timesheets](/team/timesheets#staff-phone) |
 | See what they earned | [Commission and staff pay](/team/pay#staff-phone) |
 
+<Where to="staff-me" />
+
 ![The page of a staff member with their hours, time off and settings](/images/en/app-staff-me.webp){.phone}
 
 ## Invite someone

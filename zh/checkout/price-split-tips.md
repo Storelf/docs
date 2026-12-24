@@ -6,6 +6,8 @@ description: 改价并写明原因，把一单分成现金、EFTPOS 等几种方
 
 <Devices on="counter phone" />
 
+<Where to="bill" />
+
 ![改了价并写明原因的一单，一部分付现金，一部分用 EFTPOS](/images/zh/checkout-split.webp)
 
 1. **价格**：直接输入新的价格。
@@ -24,6 +26,8 @@ description: 改价并写明原因，把一单分成现金、EFTPOS 等几种方
 
 小费默认是关的，需要时再打开。
 
+<Where to="checkout-settings" />
+
 ![收款设置：小费、员工分成和健康基金](/images/zh/checkout-settings.webp)
 
 1. **收款时加小费**：单子上每位员工会多一个小费栏。
@@ -36,6 +40,8 @@ description: 改价并写明原因，把一单分成现金、EFTPOS 等几种方
 
 点单子里的一项来改价。
 
+<Where to="counter-price" />
+
 ![在 iPad 上改价并写明原因](/images/zh/app-price.webp)
 
 1. **谁做的**：也可以在这里换人。
@@ -45,6 +51,8 @@ description: 改价并写明原因，把一单分成现金、EFTPOS 等几种方
 加小费：点**小费**旁边的**添加**。分开付：点**其他**，选一种方式，填写这部分的金额。
 
 ## 在手机上 {#phone}
+
+<Where to="phone-bill" />
 
 <div class="phones">
 

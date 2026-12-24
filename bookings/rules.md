@@ -8,6 +8,8 @@ description: Decide how far ahead customers can book, when they can cancel, and 
 
 Open **Settings › Booking rules**. Each store has its own.
 
+<Where to="booking-rules" />
+
 ![The booking rules of a store](/images/en/booking-rules.webp)
 
 1. **Set up online bookings.** Shown for a store that is not open for online bookings yet.

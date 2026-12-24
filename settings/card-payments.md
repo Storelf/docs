@@ -12,7 +12,9 @@ Online payments go through [Stripe](https://stripe.com/au), straight to your own
 
 Only the owner can do this.
 
-1. Open **Settings › Card payments** and start.
+<Where to="card-payments" />
+
+1. Start on this page.
 2. Stripe asks about you, your business and your bank account. Have your ABN and account number ready.
 3. When you come back, the page says **Ready to accept payments**.
 

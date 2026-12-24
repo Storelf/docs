@@ -8,6 +8,8 @@ description: 用今日页面打理一天：看谁有空、答复申请、登记�
 
 **预约 › 今日**适合一直开在前台。每人一行，时间从左到右，红线是现在。画面每 30 秒自动更新。
 
+<Where to="bookings" />
+
 ![今日页面，每位员工一行，当天的预约按时间排开](/images/zh/today.webp)
 
 1. **今日、日、周、列表**：同样的预约，四种看法。
@@ -22,6 +24,8 @@ description: 用今日页面打理一天：看谁有空、答复申请、登记�
 
 如果你选择自己确认预约，网上来的新预约会先成为申请。
 
+<Where to="request" again />
+
 ![一个预约申请，显示答复期限，以及批准、拒绝和改时间按钮](/images/zh/booking-request.webp)
 
 1. **答复期限**：过了这个时间申请会失效，时段重新开放。
@@ -32,6 +36,8 @@ description: 用今日页面打理一天：看谁有空、答复申请、登记�
 不想逐个确认，可以让 Storelf 自动确认，见[预约规则](/zh/bookings/rules)。
 
 ## 处理一个预约
+
+<Where to="booking" again />
 
 ![一个已确认的预约，可以收款、标记到店、未到店、改时间、加时和写备注](/images/zh/booking-details.webp)
 
@@ -45,6 +51,8 @@ description: 用今日页面打理一天：看谁有空、答复申请、登记�
 ## 今天有人临时来顶班
 
 点**添加今天上班的人**。可以选已有的员工，也可以直接填一个新名字。
+
+<Where to="staff-today" again />
 
 ![添加今天上班的人的表单，填写能做的服务和时间](/images/zh/staff-today.webp)
 
@@ -63,6 +71,8 @@ description: 用今日页面打理一天：看谁有空、答复申请、登记�
 
 App 打开就是**今日**。每人一行，和网页后台一样，右边是现在要处理的事。
 
+<Where to="counter-today" />
+
 ![iPad 上 App 的今日画面](/images/zh/app-today.webp)
 
 1. **到店顾客**：显示现在谁有空、能空多久。
@@ -75,6 +85,8 @@ App 打开就是**今日**。每人一行，和网页后台一样，右边是现
 
 ## 在手机上 {#phone}
 
+<Where to="phone-today" />
+
 ![手机上的今日画面，有一个申请和一位待收款的客人](/images/zh/app-phone-today.webp){.phone}
 
 1. **申请排在最前面**：点一下就能接受或拒绝。
@@ -83,6 +95,8 @@ App 打开就是**今日**。每人一行，和网页后台一样，右边是现
 下面是今天所有的预约，点一下就能打开。
 
 ## 员工在自己的手机上 {#staff-phone}
+
+<Where to="staff-today-phone" />
 
 ![员工的一天，显示下一位客人和今天的上班时间](/images/zh/app-staff-today.webp){.phone}
 

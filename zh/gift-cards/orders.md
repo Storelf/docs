@@ -8,6 +8,8 @@ description: 找到已售出的礼品卡，帮顾客补发、冻结、退款，�
 
 **礼品卡 › 订单**列出卖出的每一张卡，包括网上和店里卖的。
 
+<Where to="gift-orders" />
+
 ![礼品卡订单，显示售出合计和每张卡的余额](/images/zh/gift-orders.webp)
 
 1. **合计**：卖了多少钱、多少张，本月核销了多少。
@@ -16,6 +18,8 @@ description: 找到已售出的礼品卡，帮顾客补发、冻结、退款，�
 4. **更多**：打开这张卡，或查看谁看过它。
 
 ## 一张卡
+
+<Where to="gift-card" again />
 
 ![一张礼品卡的详情：余额、购买者、收件人和用卡动态](/images/zh/gift-card.webp)
 
@@ -41,6 +45,8 @@ description: 找到已售出的礼品卡，帮顾客补发、冻结、退款，�
 ## 在手机上 {#phone}
 
 打开**更多 › 礼品卡**。和网页后台一样，可以补发、冻结、退款和撤销，每次都要写原因。
+
+<Where to="phone-gift-cards" />
 
 <div class="phones">
 

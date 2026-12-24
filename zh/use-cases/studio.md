@@ -16,6 +16,8 @@ description: 有很多到店客人的按摩店或美容院：登记和收款一�
 
 ## 客人直接到店
 
+<Where to="new-booking" />
+
 ![登记到店客人，同时收现金](/images/zh/booking-new.webp)
 
 1. 选服务。

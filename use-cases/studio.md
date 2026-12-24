@@ -16,6 +16,8 @@ description: "A massage or beauty studio with walk-ins: register and take paymen
 
 ## A walk-in
 
+<Where to="new-booking" />
+
 ![Registering a walk-in and taking cash in one step](/images/en/booking-new.webp)
 
 1. Choose the service.

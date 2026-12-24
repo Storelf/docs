@@ -36,6 +36,8 @@ They go to the address in **Settings › Store details**. What you see for yours
 
 The bell on Today shows new requests, changes and cancellations, also when you do not open your email. It is the same bell as in the web admin and in the app on a Mac or iPad.
 
+<Where to="phone-notices" />
+
 ![Notifications on the phone](/images/en/app-phone-notices.webp){.phone}
 
 To see fewer of them, turn off the kinds you do not need: see [On your phone](/app/phone#fewer-notifications).

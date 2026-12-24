@@ -10,6 +10,10 @@ npm run build && npm run check   # what the pull request checks
 
 A page is in the menu when it is in `.vitepress/pages.mjs`. `npm run check` fails when a page is missing in one language, a picture does not exist, or a number in a picture has no explanation under it.
 
+## Where things are
+
+Before every picture stands `<Where to="booking-rules" />`: which part of Storelf it shows, and what to press to get there. The steps are in `.vitepress/where.mjs`, once for all pages and both languages. For the admin they also make a picture (`to-…`): `npm run shots -- to-` presses each step in the product, and fails when one leads somewhere else.
+
 ## Pictures
 
 Pictures show the demo store of the product, never a real store. `scripts/pictures.mjs` says which page to open, what to press and what the numbers point at; one run takes both languages.

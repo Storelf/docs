@@ -4,9 +4,11 @@ description: Put gift cards in your online shop with your own designs, choose th
 
 # Sell gift cards online
 
-<Devices />
+<Devices on="storefront" />
 
 Customers buy a gift card on your storefront at any time of day and it arrives by email within moments.
+
+<Where to="gift-shop" />
 
 <div class="phones">
 
@@ -28,7 +30,7 @@ Online sales need a connected account: see [Card payments](/settings/card-paymen
 
 ## Add a design
 
-Open **Gift cards › Products**.
+<Where to="gift-products" />
 
 ![The list of gift card designs with their amounts](/images/en/gift-products.webp)
 

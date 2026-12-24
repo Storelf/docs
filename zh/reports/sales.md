@@ -8,6 +8,8 @@ description: 任选一段时间，看卖了多少、顾客怎么付款、哪些�
 
 **报表 › 销售**可以汇总任意天数。只看一天，用[每日销售](/zh/checkout/daily-sales)。
 
+<Where to="reports" />
+
 ![本月的销售报表，包括营业额、每天的图表、付款方式和卖了什么](/images/zh/report.webp)
 
 1. **日期**：今天、本周、本月、上个月、今年，或任选两天。有几家门店时，可以选一家或全部。
@@ -32,7 +34,7 @@ description: 任选一段时间，看卖了多少、顾客怎么付款、哪些�
 
 ## 在 Mac 和 iPad 上 {#mac-ipad}
 
-打开**报表**，点**显示报表**。
+<Where to="counter-reports" />
 
 ![iPad 上一个月的报表](/images/zh/app-reports.webp)
 
@@ -44,7 +46,7 @@ description: 任选一段时间，看卖了多少、顾客怎么付款、哪些�
 
 ## 在手机上 {#phone}
 
-打开**更多 › 报表**。
+<Where to="phone-reports" />
 
 ![手机上的报表](/images/zh/app-phone-reports.webp){.phone}
 

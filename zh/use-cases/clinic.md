@@ -17,6 +17,8 @@ description: 接受健康基金的诊所：自己确认预约，收款时记下�
 
 申请会出现在首页和今日页面，并写着答复期限。可以批准，也可以建议另一个时间。
 
+<Where to="request" />
+
 ![诊所收到的预约申请](/images/zh/booking-request.webp)
 
 1. 在这个时间之前答复。

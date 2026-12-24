@@ -19,11 +19,13 @@ description: 在手机上搜索任何内容、查看新消息，并选择要收�
 
 **搜索**可以同时找顾客、预约、礼品卡和销售。输入姓名、电话末几位或卡号都行。
 
+<Where to="phone-search" />
+
 ![搜索一个名字，会列出顾客、预约、礼品卡和销售](/images/zh/app-phone-search.webp){.phone}
 
 ## 少收一些通知
 
-打开**更多 › 设置**。
+<Where to="phone-settings" />
 
 ![App 的设置，每类通知有一个开关](/images/zh/app-phone-settings.webp){.phone}
 

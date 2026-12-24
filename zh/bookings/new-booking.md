@@ -8,6 +8,8 @@ description: 登记电话预约或到店客人，同时收款，也可以补登�
 
 在今日页面点**新建预约**。电话预约和到店客人用同一个表单。
 
+<Where to="new-booking" />
+
 ![新建预约表单，包括服务、员工、时间、收款和顾客](/images/zh/booking-new.webp)
 
 1. **服务**：选一项。服务很多时，可以输入名称或分钟数来找。
@@ -40,6 +42,8 @@ description: 登记电话预约或到店客人，同时收款，也可以补登�
 
 在今日画面点**到店顾客**，或点右上角的**新预约**。
 
+<Where to="counter-new" />
+
 ![iPad 上的到店登记表单](/images/zh/app-new-booking.webp)
 
 1. **服务**：选客人要做的项目。
@@ -53,6 +57,8 @@ App 先保存预约。收款时打开这个预约，或之后从**待收款**里
 ## 在手机上 {#phone}
 
 在今日画面或日历顶部点 **+** 。
+
+<Where to="phone-new" />
 
 ![手机上的到店登记表单](/images/zh/app-phone-walk-in.webp){.phone}
 

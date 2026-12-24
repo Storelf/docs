@@ -8,7 +8,7 @@ description: 每天早上用邮件收到店铺昨天的数字。
 
 昨天的预约、销售和礼品卡，每天发到你的邮箱，不用打开 Storelf 也能知道。
 
-打开**设置 › 每日邮件**。
+<Where to="daily-email" />
 
 ![每日邮件的两个开关](/images/zh/digest.webp)
 

@@ -8,6 +8,8 @@ description: Find a customer, see their visits, bookings, gift cards and points,
 
 A profile is made by itself when someone books online, buys a gift card, or leaves an email or mobile at the counter.
 
+<Where to="customers" />
+
 ![The list of customers with tier, visits and last visit](/images/en/customers.webp)
 
 1. **Add customer.** A name, and a mobile or an email.
@@ -15,6 +17,8 @@ A profile is made by itself when someone books online, buys a gift card, or leav
 3. **Points.** Who has points and when they expire: see [Membership and points](/customers/membership).
 
 ## One customer
+
+<Where to="customer" again />
 
 ![A customer profile with visits, bookings, contact details and membership](/images/en/customer.webp)
 
@@ -36,7 +40,7 @@ Search for the customer, or type their mobile or email. If exactly one profile m
 
 ## On Mac and iPad {#mac-ipad}
 
-Open **Customers** and press **Show customers**.
+<Where to="counter-customers" />
 
 ![Customers on the iPad, with one profile open](/images/en/app-customers.webp)
 
@@ -48,6 +52,8 @@ Open **Customers** and press **Show customers**.
 ## On your phone {#phone}
 
 Open **More › Customers**, or use **Search**.
+
+<Where to="phone-customer" />
 
 ![A customer’s profile on the phone](/images/en/app-phone-customer.webp){.phone}
 

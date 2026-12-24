@@ -8,7 +8,7 @@ description: Get yesterday’s numbers of your store by email every morning.
 
 Yesterday’s bookings, sales and gift cards, in your inbox each day. You do not need to open Storelf.
 
-Open **Settings › Daily email**.
+<Where to="daily-email" />
 
 ![The two switches for the daily email](/images/en/digest.webp)
 

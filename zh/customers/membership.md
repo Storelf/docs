@@ -8,6 +8,8 @@ description: 设置会员等级、结账时给积分、提供奖励，以及更�
 
 老顾客付款时累积积分，消费越多等级越高。打开**设置 › 会员等级**。
 
+<Where to="tiers" />
+
 ![会员等级、积分规则和积分奖励](/images/zh/tiers.webp)
 
 1. **一个等级**：消费满多少、积分多快、会员有什么福利。
@@ -38,6 +40,8 @@ description: 设置会员等级、结账时给积分、提供奖励，以及更�
 ## 在 Mac 和 iPad 上 {#mac-ipad}
 
 打开顾客，点**调整积分**。等级和奖励在网页后台设置。
+
+<Where to="counter-points" />
 
 ![在 App 里调整积分](/images/zh/app-points.webp)
 

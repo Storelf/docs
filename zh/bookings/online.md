@@ -4,9 +4,11 @@ description: 顾客在店铺前台预约时看到什么，以及怎么把预约�
 
 # 在线预约页
 
-<Devices />
+<Devices on="storefront" />
 
 店铺前台自带预约页，全天开放。顾客不用注册账号。
+
+<Where to="book" />
 
 <div class="phones">
 
@@ -30,7 +32,7 @@ description: 顾客在店铺前台预约时看到什么，以及怎么把预约�
 
 ## 让顾客从 Google 预约
 
-打开**设置 › 预约规则**，往下找到 **Google 预约链接**。
+<Where to="google-links" />
 
 ![整个店铺、每家门店和每项服务的预约链接，各有复制按钮](/images/zh/google-links.webp)
 

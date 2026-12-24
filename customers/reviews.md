@@ -8,6 +8,8 @@ description: Collect reviews with a sign on the counter and by email, send happy
 
 **Reviews** collects what customers say about you.
 
+<Where to="reviews" />
+
 ![The reviews page with the average rating and the newest reviews](/images/en/reviews.webp)
 
 1. **Average rating.** Next to it: how many people were asked and how many went on to Google.
@@ -16,6 +18,8 @@ description: Collect reviews with a sign on the counter and by email, send happy
 4. **Settings.** What customers see first.
 
 ## Set it up
+
+<Where to="review-settings" />
 
 ![Review settings with the two ways to ask, and the counter sign](/images/en/review-settings.webp)
 
@@ -39,6 +43,8 @@ Open the review. You see the visit, who did the service, and a phone number or e
 
 Open **Reviews**. Owners and managers see it, the front desk does not.
 
+<Where to="counter-reviews" />
+
 ![Reviews on the iPad, with one that asks for contact](/images/en/app-reviews.webp)
 
 1. **Rating.** The average, and how many people gave each star.
@@ -47,7 +53,7 @@ Open **Reviews**. Owners and managers see it, the front desk does not.
 
 ## On your phone {#phone}
 
-Open **More › Reviews** and press one.
+<Where to="phone-review" />
 
 ![A review on the phone from a customer who wants to be contacted](/images/en/app-phone-review.webp){.phone}
 

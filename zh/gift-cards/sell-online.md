@@ -4,9 +4,11 @@ description: 用自己的图案在网上卖礼品卡，设置面额，以及买�
 
 # 在线卖礼品卡
 
-<Devices />
+<Devices on="storefront" />
 
 顾客随时可以在店铺前台购买礼品卡，付款后很快就能在邮箱收到。
+
+<Where to="gift-shop" />
 
 <div class="phones">
 
@@ -28,7 +30,7 @@ description: 用自己的图案在网上卖礼品卡，设置面额，以及买�
 
 ## 添加卡面
 
-打开**礼品卡 › 产品**。
+<Where to="gift-products" />
 
 ![礼品卡卡面列表，显示各自的面额](/images/zh/gift-products.webp)
 

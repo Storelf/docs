@@ -36,6 +36,8 @@ description: 预约时顾客和店铺会收到哪些邮件，什么时候附带�
 
 今日画面的铃铛会显示新的申请、改期和取消，不看邮件也能知道。它和网页后台、Mac 和 iPad 上的铃铛是同一份。
 
+<Where to="phone-notices" />
+
 ![手机上的通知](/images/zh/app-phone-notices.webp){.phone}
 
 想少收一些，可以关掉不需要的类别，见[在手机上](/zh/app/phone#少收一些通知)。

@@ -2,6 +2,7 @@
 export const sections = [
   { title: ['Get started', '快速开始'], pages: [
     ['start/overview', 'What Storelf does', 'Storelf 能做什么'],
+    ['start/find', 'Where everything is', '入口在哪里'],
     ['start/set-up', 'Set up your store', '开店设置'],
   ] },
   { title: ['Bookings', '预约'], pages: [

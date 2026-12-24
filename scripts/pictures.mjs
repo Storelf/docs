@@ -1,6 +1,8 @@
 // What each picture shows. t(English, Chinese) picks the words of the screen.
 // marks: what the numbers 1, 2, 3 … in the picture point at, in the order of the guide's list.
 // first: the first number, for phone screens that stand side by side and share one list.
+import { routes } from '../.vitepress/where.mjs'
+
 const daysAgo = days => new Date(Date.now() - days * 864e5).toLocaleDateString('en-CA', { timeZone: 'Australia/Sydney' })
 // The page without the menu on the left, down to the lowest of the things found.
 const down = (find, more = {}) => async tools => ({ left: 270, top: 66, right: 1180, around: [find(tools)].flat(), ...more })
@@ -25,10 +27,47 @@ async function sell({ page, t, go }, staff, { services = 1, tip } = {}) {
   await complete({ page, t }).click()
   await page.waitForURL(/\/admin\/sales\/\d+/)
 }
+// What the steps of a way through the menus point at.
+const target = ({ page, t }, { on, label }) => {
+  const name = t(...label)
+  if (on === 'card') return page.locator('main a').filter({ has: page.getByText(name, { exact: true }) }).first()
+  if (on === 'tab') return page.locator('main').getByRole('link', { name, exact: true }).or(page.locator('main').getByRole('tab', { name, exact: true })).first()
+  return page.getByRole('link', { name, exact: true }).first()
+}
+// One picture for each way: every step is pressed, and the last one must open the right page.
+const ways = Object.fromEntries(Object.entries(routes).map(([name, { path, steps }]) => [`to-${name}`, {
+  path: '/admin/dashboard', view: 'way', fixed: true,
+  act: async tools => {
+    for (const [index, step] of steps.slice(0, -1).entries()) {
+      await target(tools, step).click()
+      await target(tools, steps[index + 1]).waitFor()
+    }
+    await tools.page.waitForLoadState('networkidle', { timeout: 5000 }).catch(() => {})
+    if (steps.at(-1).on === 'card') await target(tools, steps.at(-1)).evaluate(card => card.scrollIntoView({ block: 'center' }))
+  },
+  marks: tools => steps.map(step => [target(tools, step), step.on === 'menu' || step.on === 'foot' ? 'right' : 'corner']),
+  after: async tools => {
+    await target(tools, steps.at(-1)).click()
+    await tools.page.waitForURL(url => url.pathname === path || url.pathname.startsWith(`${path}/`))
+  },
+}]))
+
 export default {
+  ...ways,
   // The home page of this site
   cover: { path: '/admin/bookings/today', crop: async () => ({ left: 0, top: 0, right: 1180, bottom: 840 }) },
   // Getting to know the admin
+  'admin-map': {
+    path: '/admin/business/services/list', view: 'way', fixed: true,
+    marks: ({ page, t }) => [
+      [page.getByRole('link', { name: t('Home', '首页'), exact: true }).locator(`xpath=ancestor::*[contains(., "${t('Reports', '报表')}")][1]`), 'right'],
+      page.locator('main').getByRole('link', { name: t('Team', '员工'), exact: true }).locator(`xpath=ancestor::*[contains(., "${t('Timesheets', '工时')}")][1]`),
+      [page.getByRole('link', { name: t('View storefront', '查看店铺前台') }), 'right'],
+      [page.getByRole('link', { name: t('Settings', '设置'), exact: true }).first(), 'right'],
+      [page.getByRole('button', { name: t(/notifications/i, '查看通知') }), 'bottom'],
+      [page.getByRole('button', { name: /user menu/i }), 'bottom'],
+    ],
+  },
   home: {
     path: '/admin/dashboard', crop: async () => ({ left: 0, top: 0, right: 1180 }),
     marks: ({ page, button, t }) => [
@@ -113,6 +152,11 @@ export default {
   },
 
   // What customers see
+  'storefront-menu': {
+    cards: true, customer: true, view: 'phone', path: '/', fixed: true, crop: async () => ({ left: 0, top: 0, right: 390, bottom: 620 }),
+    act: ({ page }) => page.locator('header button:visible').last().click(),
+    marks: ({ page, t }) => [page.locator('header button:visible').first(), page.locator('header a:visible').filter({ hasText: t('Gift cards', '礼品卡') }), page.locator('header a:visible').filter({ hasText: t('Book now', '立即预约') })],
+  },
   'book-service': {
     customer: true, view: 'phone', path: '/book', fixed: true,
     act: async ({ page }) => page.evaluate(() => document.querySelector('#step-service').scrollIntoView({ block: 'start' })).then(() => page.mouse.wheel(0, -90)),

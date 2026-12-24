@@ -14,6 +14,8 @@ description: 悉尼的一家按摩店怎么和技师对半分，并在收工时�
 
 **1. 所有人一半**：在**设置 › 收款设置**里，**员工分成**填 50，并打开小费。
 
+<Where to="checkout-settings" />
+
 ![收款设置，员工分成 50%](/images/zh/checkout-settings.webp)
 
 1. 打开了小费，每笔小费归一位技师。
@@ -21,6 +23,8 @@ description: 悉尼的一家按摩店怎么和技师对半分，并在收工时�
 3. 店里接受的健康基金。
 
 **2. 有人比例不同**：在这个人的资料里填他自己的比例。
+
+<Where to="staff-member" />
 
 ![一位员工的资料，分成 40%](/images/zh/commission-person.webp)
 
@@ -31,6 +35,8 @@ description: 悉尼的一家按摩店怎么和技师对半分，并在收工时�
 ## 收工时
 
 老板打开**销售 › 员工薪水**，照上面的金额付。
+
+<Where to="staff-pay" />
 
 ![当天的员工薪水](/images/zh/staff-pay.webp)
 

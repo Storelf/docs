@@ -8,6 +8,8 @@ description: 在店里收款：选谁做的、做了什么、顾客怎么付，�
 
 打开**收款**。如果客人有预约，打开预约再点**收款**，服务、员工、价格和顾客都已填好。
 
+<Where to="checkout" />
+
 ![收款页面，左边是员工和服务，右边是本单](/images/zh/checkout.webp)
 
 1. **谁做的**：先选人，小费和分成会记到这个人名下。不重要时选「不指定员工」。
@@ -43,6 +45,8 @@ description: 在店里收款：选谁做的、做了什么、顾客怎么付，�
 
 打开**收款**，或在预约里点**收款**。
 
+<Where to="counter-checkout" />
+
 ![iPad 上的收款画面，有改价和礼品卡](/images/zh/app-checkout.webp)
 
 1. **谁做的**：选员工。
@@ -54,6 +58,8 @@ description: 在店里收款：选谁做的、做了什么、顾客怎么付，�
 收款时断网了，点**再试一次**就行，不会重复记账。
 
 ## 在手机上 {#phone}
+
+<Where to="phone-checkout" />
 
 <div class="phones">
 

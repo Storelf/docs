@@ -8,7 +8,9 @@ Do these in order. Each step works on its own, so you can stop and come back.
 
 ## 1. Your store
 
-Open **Settings › Stores** and add the address and opening hours. Customers can only book while the store is open.
+Add the address and opening hours. Customers can only book while the store is open.
+
+<Where to="stores" />
 
 ![The list of stores with their address, hours, services and areas](/images/en/stores.webp)
 
@@ -17,25 +19,37 @@ Open **Settings › Stores** and add the address and opening hours. Customers ca
 
 ## 2. Services
 
-Open **Services & team** and add what you offer, with its length and price. See [Services](/team/services).
+<Where to="services" />
+
+Add what you offer, with its length and price. See [Services](/team/services).
 
 ## 3. Staff
+
+<Where to="team" />
 
 Add the people who do the work and choose their services and hours. If nobody is booked by name, as in a restaurant, skip this step. See [Staff](/team/staff).
 
 ## 4. Booking rules
 
-Open **Settings › Booking rules** and press **Set up online bookings**. Decide how far ahead customers can book and whether you confirm each booking yourself. See [Booking rules](/bookings/rules).
+<Where to="booking-rules" />
+
+Press **Set up online bookings**. Decide how far ahead customers can book and whether you confirm each booking yourself. See [Booking rules](/bookings/rules).
 
 ## 5. Checkout and tax
 
-Open **Settings › Store details** and **Checkout settings**. Enter your ABN and say whether you are registered for GST, so your invoices are right. Turn on tips if you take them.
+<Where to="store-details" />
+
+Enter your ABN and say whether you are registered for GST, so your invoices are right. If you take tips, turn them on under **Settings › Checkout settings**: see [Prices, split payments and tips](/checkout/price-split-tips).
 
 ## 6. Card payments
+
+<Where to="card-payments" />
 
 To be paid online, for example for gift cards, connect a Stripe account in **Settings › Card payments**. See [Card payments](/settings/card-payments).
 
 ## 7. The look
+
+<Where to="appearance" />
 
 Upload your logo and pick a colour. See [Storefront and logo](/settings/storefront).
 
@@ -44,6 +58,8 @@ Upload your logo and pick a colour. See [Storefront and logo](/settings/storefro
 Open your storefront on your phone and make a booking as a customer. It appears on the **Today** page. Cancel it when you are done.
 
 ## Where the settings are
+
+<Where to="settings" />
 
 ![The settings page with its groups: business, scheduling, customers, your website, account and billing](/images/en/settings.webp)
 

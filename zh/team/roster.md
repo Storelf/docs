@@ -8,6 +8,8 @@ description: 设置一次平时的上班时间，临时修改某一天，以及�
 
 **服务与团队 › 排班**按周显示谁什么时候上班。顾客只能约到上班的人。
 
+<Where to="roster" />
+
 ![一周的排班，上方是请假申请](/images/zh/roster.webp)
 
 1. **批准**：这几天变成休假，约不到这个人。
@@ -16,6 +18,8 @@ description: 设置一次平时的上班时间，临时修改某一天，以及�
 4. **某一天**：点开只修改这一天。
 
 ## 平时上班时间
+
+<Where to="roster-hours" again />
 
 ![设置平时上班时间、开始日期和休假的表单](/images/zh/roster-hours.webp)
 
@@ -46,11 +50,15 @@ description: 设置一次平时的上班时间，临时修改某一天，以及�
 
 打开**更多 › 请假申请**。答复时可以附一句话。如果那几天还有预约，会显示有几个。
 
+<Where to="phone-leave" />
+
 ![请假申请，有批准和拒绝按钮](/images/zh/app-phone-leave.webp){.phone}
 
 ## 员工在自己的手机上 {#staff-phone}
 
 **我的 › 我的班表**显示这一周，**我的 › 休假**用来请假。
+
+<Where to="staff-leave" />
 
 <div class="phones">
 

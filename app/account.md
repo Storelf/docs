@@ -20,6 +20,8 @@ One account works for all of them. Press the name of the store to switch.
 
 You can do this in the app, under **Settings › Delete account**.
 
+<Where to="phone-delete" />
+
 ![The question before an account is deleted](/images/en/app-remove.webp){.phone}
 
 - Your email, picture and access to every store are removed. This cannot be undone.

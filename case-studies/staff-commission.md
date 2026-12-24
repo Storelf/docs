@@ -14,6 +14,8 @@ Each night after closing, the owner went through the day’s records with a calc
 
 **1. Half for everyone.** Under **Settings › Checkout settings**, **Staff commission** is 50. Tips are turned on.
 
+<Where to="checkout-settings" />
+
 ![Checkout settings with a staff commission of 50 percent](/images/en/checkout-settings.webp)
 
 1. Tips are on, and each tip belongs to one therapist.
@@ -21,6 +23,8 @@ Each night after closing, the owner went through the day’s records with a calc
 3. The health funds the shop accepts.
 
 **2. Someone with a different share.** On that person’s profile there is a share of their own.
+
+<Where to="staff-member" />
 
 ![A share of 40 percent on one profile](/images/en/commission-person.webp)
 
@@ -31,6 +35,8 @@ Each night after closing, the owner went through the day’s records with a calc
 ## At closing time
 
 The owner opens **Sales › Staff pay** and pays what it says.
+
+<Where to="staff-pay" />
 
 ![Staff pay for the day](/images/en/staff-pay.webp)
 
