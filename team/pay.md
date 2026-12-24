@@ -46,7 +46,7 @@ In this picture Alex did two services of $110 and got a $10 tip. Without GST tha
 
 ## Who can see it
 
-Only people who may see reports: owners and managers. Staff see their own earnings in the [staff app](/app/staff), never anyone else’s.
+Only people who may see reports: owners, managers and accountants. Staff see their own earnings in the [staff app](/app/staff), never anyone else’s.
 
 ## On Mac and iPad {#mac-ipad}
 

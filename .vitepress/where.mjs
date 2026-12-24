@@ -68,6 +68,7 @@ export const where = {
   'gift-card': from('gift-orders', say('At the right of the card, press **⋯**, then **View**.', '点这张卡右边的 **⋯** ，再点**查看**。')),
   customer: from('customers', say('Press a customer in the list.', '在列表里点一位顾客。')),
   'team-more': from('team', say('For numbers 4 and 5: at the right of a person, press **⋯**.', '要看到 4 和 5，点一位员工右边的 **⋯** 。')),
+  role: from('access', say('Press **Create role**.', '点**新建角色**。')),
   'staff-member': from('team', say('Press the name of the person.', '点这位员工的名字。')),
   'roster-hours': from('roster', say('Press a name on the left of the roster.', '点排班左边的名字。')),
 
