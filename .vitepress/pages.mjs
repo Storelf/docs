@@ -54,6 +54,7 @@ export const sections = [
     ['app/phone', 'On your phone', '在手机上'],
     ['app/staff', 'For staff', '给员工用'],
     ['app/account', 'Your account', '你的账号'],
+    ['app/privacy', 'Privacy policy', '隐私政策'],
   ] },
   { title: ['Use cases', '使用场景'], pages: [
     ['use-cases/', 'Overview', '概览'],

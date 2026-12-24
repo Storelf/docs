@@ -25,7 +25,8 @@ for (const file of files) {
   const source = readFileSync(join(root, file), 'utf8')
   if (!listed.has(chinese ? file.slice(3) : file)) add('not in .vitepress/pages.mjs')
   if (!/^description: \S/m.test(source)) add('no description')
-  if (/users\.au/i.test(source)) add('names something that is not for customers')
+  // The privacy policy has to name who handles the data.
+  if (/users\.au/i.test(source) && !file.endsWith('app/privacy.md')) add('names something that is not for customers')
   if (/platform fee[^.\n]*\d+(\.\d+)?%|平台费[^。\n]*\d+(\.\d+)?%/i.test(source)) add('gives a platform fee, which is not decided')
   if (/\b(Starter|Basic|Advanced|Enterprise)\b|plans? or above|(higher|every|free|paid) plans?\b|免费套餐|所有套餐|以上套餐|套餐越高/.test(source)) add('says what a plan includes, which changes; describe the feature only')
   if (/\bappointments?\b/i.test(source)) add('says "appointment"; the product says "booking"')
