@@ -6,7 +6,7 @@ description: Connect a Stripe account so customers can pay online, and see where
 
 <Devices />
 
-Online payments go through [Stripe](https://stripe.com/au), straight to your own account. You need this to sell gift cards online.
+Online payments go through [Stripe](https://stripe.com/au), straight to your own account. You need this to sell gift cards online and to ask for [deposits](/bookings/deposits).
 
 ## Connect your account
 

@@ -1,8 +1,8 @@
 ---
-description: Which emails customers and your store get about a booking, and when a calendar file comes with them.
+description: Which emails and texts customers get about a booking, which emails your store gets, and when a calendar file comes with them.
 ---
 
-# Booking emails
+# Emails and texts
 
 <Devices on="phone" />
 
@@ -19,6 +19,22 @@ Storelf writes to the customer whenever something about the booking changes. The
 
 The link **View booking** in the email works until a week after the booking.
 
+## Texts to customers
+
+Storelf can also text them. Out of the box they get a reminder the day before; each store can change that.
+
+<Where to="booking-settings" />
+
+![The three choices for texts: none, the reminder, or all of them](/images/en/booking-texts.webp)
+
+1. **No texts.** Emails only.
+2. **Reminder the day before.** Also reaches customers who left only a phone number.
+3. **Reminder, confirmation and changes.** A text for a confirmed, moved or cancelled booking as well.
+
+A text names the service, the time and your store, in the customer’s language. If the store has a phone number, the reminder has it too. A request you have not answered yet is not texted.
+
+Your plan sets how many texts you can send each month; texted invoices count too, and a long text counts as more than one. How many you have used is under **Settings › Plan and billing**, and you get an email before they run out. After that only emails go out until the next month. Bookings carry on as usual.
+
 ## Emails to you
 
 Your store gets an email about new online bookings, changes and cancellations. It names the store and location, so you can tell them apart if you have several.
@@ -29,6 +45,7 @@ They go to the address in **Settings › Store details**. What you see for yours
 
 - Look at the address on the booking. A typing mistake is the usual reason.
 - Ask them to look in their spam folder.
+- For a text, look at the mobile number, and whether you have texts left this month.
 - A walk-in without an email or mobile gets nothing.
 - Nothing is sent for someone you register after their service has finished.
 

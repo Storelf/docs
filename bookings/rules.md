@@ -15,8 +15,10 @@ Open **Settings › Booking rules**. Each store has its own.
 1. **Set up online bookings.** Shown for a store that is not open for online bookings yet.
 2. **Edit.** Change the rules of this store.
 3. **How far ahead customers can book.** 30 days is common. A longer time means more changes later.
-4. **Until when they can cancel.** Separately for bookings with and without payment.
-5. **Automatically confirm bookings.** On: a free time is booked at once. Off: you answer each request.
+4. **Deposit when booking online.** See [Deposits](/bookings/deposits).
+5. **Texts to customers.** See [Emails and texts](/bookings/emails).
+6. **Until when they can cancel.** Separately for bookings with and without payment.
+7. **Automatically confirm bookings.** On: a free time is booked at once. Off: you answer each request.
 
 ## Confirm yourself or automatically?
 

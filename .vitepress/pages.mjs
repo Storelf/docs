@@ -11,7 +11,8 @@ export const sections = [
     ['bookings/calendar', 'Calendar and changes', '日历和改动'],
     ['bookings/online', 'Online booking page', '在线预约页'],
     ['bookings/rules', 'Booking rules', '预约规则'],
-    ['bookings/emails', 'Booking emails', '预约邮件'],
+    ['bookings/deposits', 'Deposits', '订金'],
+    ['bookings/emails', 'Emails and texts', '邮件和短信'],
   ] },
   { title: ['Checkout and sales', '收款与销售'], pages: [
     ['checkout/take-payment', 'Take a payment', '收款'],
