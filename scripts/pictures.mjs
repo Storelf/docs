@@ -231,6 +231,11 @@ export default {
     path: `/admin/sales?date=${daysAgo(2)}`, crop: down(({ page }) => page.locator('main table').first(), { space: 20 }),
     marks: ({ page, t }) => [page.getByLabel(t('Previous day', '前一天')).locator('xpath=..'), page.getByText(t('Revenue', '营业额'), { exact: true }).first().locator('xpath=..'), page.getByLabel(t('Hide amounts', '隐藏金额'))],
   },
+  'tax-details': {
+    path: '/admin/settings/checkout', act: ({ page }) => page.getByText('HARBOUR STUDIO PTY LTD').waitFor(),
+    crop: async ({ page, t }) => ({ around: [page.getByText(t('Invoices and tax', '发票和税务'), { exact: true }), page.getByText('HARBOUR STUDIO PTY LTD'), page.getByRole('button', { name: t('Save', '保存') }).first()], space: 30 }),
+    marks: ({ page, t }) => [page.locator('#abn').locator('xpath=../..'), page.getByRole('switch', { name: t('Registered for GST', '已登记 GST') }), page.getByRole('button', { name: t('Save', '保存') }).first()],
+  },
   'checkout-settings': {
     path: '/admin/settings/checkout', act: ({ page, t }) => page.getByLabel(t('Staff commission', '员工分成')).fill('50'),
     crop: async ({ page, t }) => ({ around: [page.getByText(t('Take tips at checkout', '收款时加小费')).locator('xpath=..'), page.getByText(t('Customers can pick these when they pay with a health fund.', '顾客用健康基金付款时可以选这些。')), page.getByText('Medibank')], space: 30 }),

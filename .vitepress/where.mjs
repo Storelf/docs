@@ -27,7 +27,6 @@ export const routes = {
   timesheets: admin('/admin/timesheets', menu('Services & team', '服务与团队'), tab('Timesheets', '工时')),
   reports: admin('/admin/reports/sales', menu('Reports', '报表')),
   settings: admin('/admin/settings', settings),
-  'store-details': card('/admin/settings/general', 'Store details', '店铺资料'),
   stores: card('/admin/business/locations/list', 'Stores', '门店'),
   'checkout-settings': card('/admin/settings/checkout', 'Checkout settings', '收款设置'),
   'booking-rules': card('/admin/booking-settings', 'Booking rules', '预约规则'),

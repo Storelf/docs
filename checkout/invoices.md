@@ -21,7 +21,19 @@ Every sale has an invoice. You find it right after checkout, and later under **S
 
 Yes, if your store is registered for GST: it says **Tax Invoice** and shows your name, ABN, the date, every item and the GST included. If you are not registered, it is an ordinary **Invoice** and says that no GST is included.
 
-Set this up once in **Settings › Store details**.
+## Enter your ABN and GST
+
+Do this once, before the first sale. Until then invoices have no ABN and no GST. If you have not done it yet, the home page reminds you.
+
+<Where to="checkout-settings" />
+
+![Invoices and tax: the ABN with the name of the business, and the switch for GST](/images/en/tax-details.webp)
+
+1. **ABN.** Type the name of your business or the number, and choose your business from the list. Its registered name appears below, so you can see that it is the right one.
+2. **Registered for GST.** Filled in from the business register. On means that your prices include GST and your invoices are tax invoices.
+3. **Save.** Sales from now on follow it. Earlier sales stay as they were.
+
+The ABN is also on receipts and on emails to customers.
 
 ## Invoice numbers
 

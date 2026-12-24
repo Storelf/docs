@@ -37,9 +37,9 @@ Press **Set up online bookings**. Decide how far ahead customers can book and wh
 
 ## 5. Checkout and tax
 
-<Where to="store-details" />
+<Where to="checkout-settings" />
 
-Enter your ABN and say whether you are registered for GST, so your invoices are right. If you take tips, turn them on under **Settings › Checkout settings**: see [Prices, split payments and tips](/checkout/price-split-tips).
+Choose your business by its name or ABN, so your invoices are right: see [Enter your ABN and GST](/checkout/invoices#enter-your-abn-and-gst). If you take tips, turn them on here too: see [Prices, split payments and tips](/checkout/price-split-tips).
 
 ## 6. Card payments
 

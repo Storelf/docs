@@ -37,9 +37,9 @@ description: 按顺序设置一家新店：地址和营业时间、服务、员�
 
 ## 5. 收款和税
 
-<Where to="store-details" />
+<Where to="checkout-settings" />
 
-填写 ABN，并选择是否注册了 GST，发票才会正确。要收小费的话，在**设置 › 收款设置**里打开，见[改价、分开付和小费](/zh/checkout/price-split-tips)。
+用名称或 ABN 选你的商家，发票才会正确，见[填写 ABN 和 GST](/zh/checkout/invoices#填写-abn-和-gst)。要收小费的话，也在这里打开，见[改价、分开付和小费](/zh/checkout/price-split-tips)。
 
 ## 6. 收款账户
 

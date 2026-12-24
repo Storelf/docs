@@ -10,8 +10,8 @@ description: "A clinic that takes health funds: confirm bookings yourself, recor
 
 1. In [booking rules](/bookings/rules), leave **Automatically confirm bookings** off, so you can look at each request first.
 2. On each [service](/team/services), add buffer time after the session for notes and cleaning.
-3. In **Settings › Checkout settings**, keep the health funds your customers use and remove the rest.
-4. In **Settings › Store details**, enter your ABN and whether you are registered for GST.
+3. In **Settings › Checkout settings**, choose your business by its name or ABN, and check whether GST is right.
+4. On the same page, keep the health funds your customers use and remove the rest.
 
 ## A new customer books
 

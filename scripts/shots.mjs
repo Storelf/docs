@@ -124,7 +124,7 @@ async function take(name, picture, language, again = true) {
   try {
     // Registered for GST, takes tips, and its storefront speaks the reader's language.
     await page.request.post(`${demo.baseURL}/__playwright/store`, {
-      headers: { 'X-Playwright-Test': id }, data: { options: { gst_registered: true, abn: '51 824 753 556', checkout_tips_enabled: true, storefront_locale: language, logo_url: `${demo.baseURL}/harbour/logo.svg`, storefront_hero_image_url: `${demo.baseURL}/harbour/hero.jpg`, ...picture.options }, auto_confirm_bookings: picture.confirm },
+      headers: { 'X-Playwright-Test': id }, data: { options: { gst_registered: true, abn: '99 999 999 060', checkout_tips_enabled: true, storefront_locale: language, logo_url: `${demo.baseURL}/harbour/logo.svg`, storefront_hero_image_url: `${demo.baseURL}/harbour/hero.jpg`, ...picture.options }, auto_confirm_bookings: picture.confirm },
     })
     if (picture.cards) await uploadCards(page, tools, show)
     if (!picture.customer) await tools.openAdmin()

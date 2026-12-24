@@ -38,7 +38,7 @@ description: 关于功能、预约、收款、礼品卡、员工和 Storelf App 
 可以，各部分加起来要等于应收金额。见[分开付](/zh/checkout/price-split-tips#分开付)。
 
 **开出来的是税务发票吗？**
-注册了 GST 并填写了 ABN 就是。见[发票和小票](/zh/checkout/invoices)。
+登记了 GST 并填写了 ABN 就是。见[发票和小票](/zh/checkout/invoices)。
 
 **有一单做错了怎么办？**
 写明原因作废，再重新登记。原来的单子会留在列表里。
