@@ -30,7 +30,7 @@ Further down you find **What was sold** and **Staff**: how many services each pe
 
 ## Who can see it
 
-Owners and managers. Voided sales are never in the totals: they are listed separately.
+Owners, managers and accountants. Voided sales are never in the totals: they are listed separately.
 
 ## On Mac and iPad {#mac-ipad}
 

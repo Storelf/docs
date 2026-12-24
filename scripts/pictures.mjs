@@ -360,7 +360,7 @@ export default {
   team: {
     path: '/admin/business/staff/list', act: async ({ page, t }) => { await page.getByRole('row').filter({ hasText: 'Priya' }).getByRole('button', { name: t('More', '更多') }).click() },
     crop: down(({ page }) => page.locator('main table tbody tr').last(), { space: 40 }),
-    marks: ({ page, t }) => [page.getByText(t('Add team member', '添加员工'), { exact: true }), page.getByText(t('10% commission', '分成 10%')).first(), page.getByRole('row').filter({ hasText: 'Mia Chen' }).getByText('Store Operator'), page.getByRole('menuitem', { name: t('Give admin access', '开通后台权限') }), page.getByRole('menuitem', { name: t('Invite to the staff app', '邀请使用员工端') })],
+    marks: ({ page, t }) => [page.getByText(t('Add team member', '添加员工'), { exact: true }), page.getByText(t('10% commission', '分成 10%')).first(), page.getByRole('row').filter({ hasText: 'Mia Chen' }).getByText(t('Front Desk', '前台')), page.getByRole('menuitem', { name: t('Give admin access', '开通后台权限') }), page.getByRole('menuitem', { name: t('Invite to the staff app', '邀请使用员工端') })],
   },
   roster: {
     path: '/admin/roster', crop: down(({ page }) => page.locator('main table').last(), { space: 14 }),
@@ -375,8 +375,21 @@ export default {
     marks: ({ page, t }) => [page.getByText('8:58–?').first(), page.getByText(t('Total', '合计'), { exact: true })],
   },
   access: {
-    path: '/admin/teams', crop: down(({ page }) => page.getByText('Store Operator', { exact: true }).last(), { space: 60 }),
-    marks: ({ page, t }) => [exact(page, t('Add', '添加')), page.getByText('Store Operator', { exact: true }).first(), page.getByText(t('Create role', '新建角色')), page.getByText('Store Manager', { exact: true }).last()],
+    path: '/admin/teams', crop: down(({ page }) => page.locator('[data-team-roles] li').filter({ hasText: /Accountant|财务/ }), { space: 4 }),
+    marks: ({ page, t }) => [exact(page, t('Add', '添加')), page.locator('main').getByRole('button', { name: /Mia Chen/ }), exact(page, t('Create role', '新建角色'))],
+  },
+  role: {
+    path: '/admin/teams',
+    act: async ({ page, t }) => {
+      await page.setViewportSize({ width: 1180, height: 1300 })
+      await exact(page, t('Create role', '新建角色')).click()
+      await page.locator('#team-role-name').fill(t('Weekend desk', '周末前台'))
+      await page.locator('#team-role-start').click()
+      await page.getByRole('option', { name: t('Front Desk', '前台'), exact: true }).click()
+      await page.waitForTimeout(400)
+    },
+    crop: async ({ page }) => { const box = await page.locator('#team-role-form').boundingBox(); return { left: box.x - 40, top: box.y - 70, right: box.x + box.width + 40, bottom: box.y + box.height + 90 } },
+    marks: ({ page }) => [page.locator('#team-role-start'), page.locator('[data-area=bookings]').getByRole('radio').first().locator('xpath=../..'), page.locator('[data-switch=refunds]').getByRole('switch')],
   },
 
   // Reports and settings

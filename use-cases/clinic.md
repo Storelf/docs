@@ -43,4 +43,4 @@ Storelf records what the fund paid. It does not send the claim.
 
 ## Who sees what
 
-Give the receptionist the role **Store Operator**: bookings, customers and checkout, but no reports and no pay. See [Admin access](/team/access).
+Give the receptionist the role **Front Desk**: bookings, customers and checkout, but no reports and no pay. See [Admin access](/team/access).
