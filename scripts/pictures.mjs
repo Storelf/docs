@@ -170,7 +170,7 @@ export default {
       await bookingRules(tools)
       await tools.page.locator('#text_messages').click()
     },
-    crop: async ({ page, t }) => ({ around: [page.locator('#text_messages_title'), page.getByText(t('Reminder, confirmation and changes', '提醒、确认和变更'), { exact: true }).last()] }),
+    crop: async ({ page, t }) => ({ around: [page.locator('#text_messages_title'), page.getByText(t('Reminder, confirmation and changes', '提醒、确认和变更'), { exact: true }).last()], space: 12 }),
     marks: ({ page, t }) => [[page.getByText(t('No texts', '不发短信'), { exact: true }).last(), 'right'], [page.getByText(t('Reminder the day before', '前一天提醒'), { exact: true }).last(), 'right'], [page.getByText(t('Reminder, confirmation and changes', '提醒、确认和变更'), { exact: true }).last(), 'right']],
   },
   'google-links': {
@@ -307,8 +307,8 @@ export default {
       await page.getByText(t('Gift card details', '礼品卡详情')).waitFor()
       await page.waitForTimeout(900)
     },
-    crop: async ({ page }) => ({ around: [page.locator('.gift-card-dialog')], space: 0 }),
-    marks: ({ page, t }) => { const card = page.locator('.gift-card-dialog'); return [card.getByText('$150.00').first(), card.getByRole('button', { name: t('Transactions', /交易/) }), card.getByRole('button', { name: t('Gift card aftercare', /售后/) }), card.getByRole('button', { name: t(/Redeem balance/i, /核销|兑换/) }).last()] },
+    crop: async ({ panel }) => ({ around: [panel], space: 0 }),
+    marks: ({ panel: card, t }) => [card.getByText('$150.00').first(), card.getByRole('button', { name: t('Transactions', /交易/) }), card.getByRole('button', { name: t('Gift card aftercare', /售后/) }), card.getByRole('button', { name: t(/Redeem balance/i, /核销|兑换/) }).last()],
   },
   'gift-redeem': {
     path: '/admin/gift-cards/redemption', crop: down(({ page }) => page.locator('main table tbody tr').nth(3), { space: 6 }),
@@ -415,22 +415,22 @@ export default {
   'commission-person': {
     path: '/admin/business/staff/list', act: async ({ page, t }) => {
       await page.getByText('Priya Nair').first().click()
-      await page.getByLabel(t('Commission (%)', '分成比例（%）')).fill('40')
+      await page.getByLabel(t(/^Commission \(%\)/, /^分成比例/)).fill('40')
     },
-    crop: async ({ page, t }) => ({ around: [page.getByText(t('Edit staff member', '编辑员工')), page.getByLabel(t('Hire date', '入职日期')), page.getByLabel(t('First Name *', '名 *')), page.getByLabel(t('Commission (%)', '分成比例（%）'))], space: 34 }),
-    marks: ({ page, t }) => [page.getByLabel(t('Commission (%)', '分成比例（%）'))],
+    crop: async ({ page, t }) => ({ around: [page.getByText(t('Edit staff member', '编辑员工')), page.getByLabel(t(/^Hire date/, /^入职日期/)), page.getByLabel(t(/^First name/, /^名/)), page.getByLabel(t(/^Commission \(%\)/, /^分成比例/))], space: 34 }),
+    marks: ({ page, t }) => [page.getByLabel(t(/^Commission \(%\)/, /^分成比例/))],
   },
   'staff-pay': {
     act: async tools => {
       const { page, t, go } = tools
       await go('/admin/settings/checkout')
       await page.getByLabel(t('Staff commission', '员工分成')).fill('50')
-      await exact(page, t('Save', '保存')).click()
+      await exact(page.locator('form').filter({ has: page.getByLabel(t('Staff commission', '员工分成')) }), t('Save', '保存')).click()
       await page.waitForTimeout(1200)
       await go('/admin/business/staff/list')
       await page.getByText('Priya Nair').first().click()
-      await page.getByLabel(t('Commission (%)', '分成比例（%）')).fill('40')
-      await exact(page, t('Save Changes', '保存更改')).last().click()
+      await page.getByLabel(t(/^Commission \(%\)/, /^分成比例/)).fill('40')
+      await exact(page, t('Save changes', '保存更改')).last().click()
       await page.waitForTimeout(1500)
       await sell(tools, 'Alex Morgan')
       await sell(tools, 'Alex Morgan', { tip: 10 })

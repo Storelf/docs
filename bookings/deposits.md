@@ -44,7 +44,7 @@ Open the booking and press **Check out**. **Deposit paid online** is already amo
 | The customer, too late | They cannot cancel online any more and have to contact you |
 | You | You choose. **Return the deposit** is ticked unless you change it |
 
-Until when is “in time”? You set it under **Cancellation Policy** in the [booking rules](/bookings/rules). A refund usually takes a few days to show on the customer’s card.
+Until when is “in time”? You set it under **Cancellation policy** in the [booking rules](/bookings/rules). A refund usually takes a few days to show on the customer’s card.
 
 If a customer does not come, the deposit stays with you.
 

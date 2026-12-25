@@ -90,6 +90,12 @@ async function uploadCards(page, { t, go, openAdmin }, show) {
   await page.setViewportSize(small)
 }
 
+// Requests still on their way when the page closes must not stop the other pictures.
+async function close(context) {
+  await context.unrouteAll({ behavior: 'ignoreErrors' })
+  await context.close()
+}
+
 async function take(name, picture, language, again = true) {
   const context = await browser.newContext({ ...views[picture.view || 'desktop'], locale: locales[language], timezoneId: demo.timezone, ...picture.context })
   const id = randomUUID()
@@ -169,12 +175,12 @@ async function take(name, picture, language, again = true) {
     console.log(`${language} ${name}  ${Math.round(clip.width)}×${Math.round(clip.height)}  ${Math.round(image.length / 1024)} KB`)
   } catch (error) {
     // Once more: a busy computer is slow to answer.
-    if (again) { await context.close(); return take(name, picture, language, false) }
+    if (again) { await close(context); return take(name, picture, language, false) }
     process.exitCode = 1
     console.log(`! ${language} ${name}: ${error.message.split('\n').slice(0, 3).join(' ')}`)
     if (process.env.SHOW_FAILED) await page.screenshot({ path: join(process.env.SHOW_FAILED, `${language}-${name}.png`) }).catch(() => {})
   }
-  await context.close()
+  await close(context)
 }
 
 try {
