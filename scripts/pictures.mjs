@@ -3,7 +3,6 @@
 // first: the first number, for phone screens that stand side by side and share one list.
 import { routes } from '../.vitepress/where.mjs'
 
-const daysAgo = days => new Date(Date.now() - days * 864e5).toLocaleDateString('en-CA', { timeZone: 'Australia/Sydney' })
 // The page without the menu on the left, down to the lowest of the things found.
 const down = (find, more = {}) => async tools => ({ left: 270, top: 66, right: 1180, around: [find(tools)].flat(), ...more })
 // Only the panel that is open.
@@ -272,7 +271,7 @@ export default {
     marks: ({ page, t }) => [page.getByText(t('Print receipt', '打印小票')), page.getByText(t('Print A4', '打印 A4')), page.getByRole('menuitem', { name: t('Void sale', '作废') }), exact(page, t('Send invoice', '发送发票'))],
   },
   'daily-sales': {
-    path: `/admin/sales?date=${daysAgo(2)}`, crop: down(({ page }) => page.locator('main table').first(), { space: 20 }),
+    path: ({ daysAgo }) => `/admin/sales?date=${daysAgo(2)}`, crop: down(({ page }) => page.locator('main table').first(), { space: 20 }),
     marks: ({ page, t }) => [page.getByLabel(t('Previous day', '前一天')).locator('xpath=..'), page.getByText(t('Revenue', '营业额'), { exact: true }).first().locator('xpath=..'), page.getByLabel(t('Hide amounts', '隐藏金额'))],
   },
   'tax-details': {
@@ -445,7 +444,7 @@ export default {
       await sell(tools, 'Priya Nair')
       await go('/admin/staff-pay')
     },
-    crop: down(({ page }) => page.locator('main table').last(), { space: 60 }),
+    crop: down(({ page }) => page.locator('main p').last()),
     marks: ({ page, t }) => [page.getByLabel(t('Previous day', '前一天')).locator('xpath=..'), page.getByText('50%').first(), page.getByText('40%').first(), page.locator('main table').last().getByText('$110.00').first()],
   },
 }
