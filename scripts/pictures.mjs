@@ -343,6 +343,14 @@ export default {
     path: '/admin/loyalty/tiers', crop: down(({ page, t }) => page.getByText(t('Add a reward', '添加奖励')), { left: 270 }),
     marks: ({ page, t }) => [page.getByText('Gold', { exact: true }).first(), page.getByLabel(t(/^Award points/, /^结账时给积分/)).or(page.getByText(t('Award points at checkout', '结账时给积分'))), page.getByLabel(t(/^Points per/, /^每付/)), page.getByText(t('Add a reward', '添加奖励'))],
   },
+  marketing: {
+    path: '/admin/marketing', crop: down(({ page }) => page.locator('main table tbody tr').nth(3), { space: 6 }),
+    marks: ({ page, t }) => [page.getByText(t('On', '已开启'), { exact: true }).first(), page.getByText(t('Booked or bought after', '之后预约或消费')).first(), page.getByRole('link', { name: t(/^Set up/, /^设置: /) }).first(), page.locator('main table tbody').getByText(t('Came back', '已回来'), { exact: true }).first()],
+  },
+  'marketing-birthday': {
+    path: '/admin/marketing/birthday', crop: down(({ page }) => page.locator('#marketing-subject')),
+    marks: ({ page, t }) => [page.getByText(t('Send this message automatically', '自动发送这条消息')), page.locator('#marketing-days'), page.locator('label[for=marketing-email]'), page.locator('#marketing-points'), page.getByRole('heading', { name: t('Preview', '预览') })],
+  },
   reviews: {
     path: '/admin/feedback', crop: down(({ page }) => page.getByRole('listitem').filter({ hasText: 'Great treatment' }).first(), { space: 8 }),
     marks: ({ page, t }) => [page.getByText(t('Average rating', '平均评分')).locator('xpath=..'), page.getByText(t(/^Asked for contact/, /^希望联系/)).first(), page.getByText(t('Mark as contacted', '标为已联系')).first(), page.locator('main').getByText(t('Settings', '设置'), { exact: true })],
