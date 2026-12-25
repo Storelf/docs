@@ -18,6 +18,15 @@ description: Invite managers and the front desk to the admin, choose a ready-mad
 
 For someone on your team, use **Give admin access** in the [staff list](/team/staff). Their profile and account are then linked.
 
+## Invitations and seats {#invitations}
+
+Your plan sets how many people can have admin access. At the top of the list you see how many seats are used: you, everyone who joined, and invitations that can still be accepted.
+
+- An invitation is valid for **7 days**. After that it says **Expired**, and its seat is free again.
+- To send it once more, press **⋯** beside it, then **Send again**. The 7 days start again. An expired invitation needs a free seat.
+- Wrong address? Press **⋯**, then **Cancel invitation**.
+- After a change to a smaller plan everyone who joined keeps their access. You can invite again when a seat is free.
+
 ## Ready-made roles
 
 <div class="levels">
