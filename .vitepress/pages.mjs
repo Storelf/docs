@@ -29,6 +29,7 @@ export const sections = [
   { title: ['Customers', '顾客'], pages: [
     ['customers/profiles', 'Customer profiles', '顾客资料'],
     ['customers/membership', 'Membership and points', '会员和积分'],
+    ['customers/automated-messages', 'Automated messages', '自动消息'],
     ['customers/reviews', 'Reviews', '评价'],
   ] },
   { title: ['Services and team', '服务与团队'], pages: [
