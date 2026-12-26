@@ -12,9 +12,10 @@ description: See who changed what in your store, when, and on which device.
 
 ![The activity log with changes, the person, the device and the time](/images/en/activity.webp)
 
-1. **Everyone.** Show only one person.
-2. **All changes.** Show only one kind, such as sales, bookings or devices and PINs.
-3. **Where.** The web admin, or the name of the Mac or iPad.
+1. **Any day.** Show only one day.
+2. **Everyone.** Show only one person.
+3. **All changes.** Show only one kind, such as sales, bookings or devices and PINs.
+4. **Where.** The web admin, or the name of the Mac or iPad.
 
 A line says what changed: a price of $135 that became $145, or a booking that went to another person. Money and reasons are there too.
 
