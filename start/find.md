@@ -25,6 +25,8 @@ Everything can be done here, in any web browser. Open [my.storelf.com](https://m
 5. **Notifications.** New requests, changes and gift cards sold.
 6. **Your account.** Your profile, and signing out.
 
+**Guide**, beside the title of a page, opens the guide for that page.
+
 Is something missing? You only see what your [role](/team/access) allows.
 
 ## Storefront {#storefront}

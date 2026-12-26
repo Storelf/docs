@@ -161,7 +161,7 @@ export default {
   },
   'deposit-rule': {
     path: '/admin/booking-settings', act: askDeposit,
-    crop: async ({ page, t }) => ({ around: [page.getByRole('heading', { name: t('Deposit when booking online', '网上预约收订金') }), page.getByText(t(/^Paying confirms the booking/, /^顾客付款后，预约立即确认/))] }),
+    crop: async ({ page, t }) => ({ around: [page.getByRole('heading', { name: t('Deposit when booking online', '网上预约收订金') }), page.getByText(t(/^Paying confirms the booking/, /^顾客付款后，预约立即确认/)), page.getByRole('link', { name: t('How deposits work', '订金怎么用') })] }),
     marks: ({ page }) => [page.locator('#deposit_rule'), page.locator('#deposit_rule_value')],
   },
   'booking-texts': {
