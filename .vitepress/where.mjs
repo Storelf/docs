@@ -38,6 +38,7 @@ export const routes = {
   'web-address': card('/admin/settings/custom-domain', 'Web address', '网址'),
   'card-payments': card('/admin/settings/payments/stripe-connect', 'Card payments', '收款账户'),
   access: card('/admin/teams', 'Admin access', '后台权限'),
+  texts: card('/admin/settings/texts', 'Text messages', '短信'),
   activity: card('/admin/settings/activity', 'Activity log', '操作记录'),
   'daily-email': card('/admin/settings/daily-digest', 'Daily email', '每日邮件'),
 }
