@@ -30,6 +30,15 @@ const field = (scope, name) => scope.getByLabel(name, { exact: true })
 const open = async (tools, name) => { await tools.page.getByText(name, { exact: true }).first().click(); await tools.page.getByRole('dialog').getByRole('heading').first().waitFor() }
 const form = (page, heading) => page.locator('form, [role=dialog], .modal, div').filter({ hasText: heading }).filter({ has: page.locator('input') }).last()
 
+// The reminder with words of the store's own.
+async function writeReminder({ page, t, go }) {
+  await go(`/admin/settings/emails/booking_reminder?language=${t('en', 'zh')}`)
+  await page.locator('#email-subject').fill(t('See you soon, {{first_name}}', '{{first_name}}，到时见'))
+  await page.locator('#email-body').fill(t('# See you soon\n\n{{greeting}}\n\nYour booking is coming up. Please come **ten minutes** early.', '# 到时见\n\n{{greeting}}\n\n你的预约快到了，请提前**十分钟**到店。'))
+  await page.locator('#email-closing').fill(t('There is free parking behind the building.', '店后面有免费停车位。'))
+  await page.frameLocator('iframe').getByText(t('free parking', '免费停车位')).waitFor()
+}
+
 async function sell({ page, t, go }, staff, { services = 1, tip } = {}) {
   await go('/admin/checkout')
   await exact(page, staff).click()
@@ -416,6 +425,25 @@ export default {
   texts: {
     path: '/admin/settings/texts', crop: down(({ page }) => page.locator('main table tbody tr').nth(4), { space: 6 }),
     marks: ({ page, t }) => [page.getByText(t('Left in your plan this month', '本月套餐剩余')), page.getByText(t('Bought texts left', '已购短信剩余')), page.getByRole('link', { name: t('Buy text messages', '购买短信') }), page.locator('main table').first().locator('thead th').last()],
+  },
+  'customer-emails': {
+    path: '/admin/settings/emails', crop: down(({ page, t }) => page.locator('main').getByText(t('Request declined', '申请被拒绝'), { exact: true }).filter({ visible: true }).first(), { space: 40 }),
+    act: async tools => {
+      await writeReminder(tools)
+      const saved = tools.page.waitForResponse(response => response.request().method() === 'GET' && response.url().includes('booking_reminder'))
+      await exact(tools.page, tools.t('Save', '保存')).click()
+      await saved
+      await tools.go('/admin/settings/emails')
+    },
+    marks: ({ page, t }) => [page.locator('main').getByRole('link', { name: t('Reminder', '预约提醒'), exact: true }).filter({ visible: true }).first(), page.locator('main table').getByText(t('English', '中文'), { exact: true }).filter({ visible: true }).first()],
+  },
+  'customer-email': {
+    // Wide enough for the preview to stand beside the words.
+    path: '/admin/settings/emails', act: writeReminder, context: { viewport: { width: 1360, height: 900 } }, crop: async ({ page }) => ({ left: 500, top: 66, right: 1360, around: [page.locator('iframe')], space: 10 }),
+    marks: ({ page, t }) => [
+      page.locator('#email-language'), page.locator('#email-subject'), page.locator('#email-body'), page.locator('main form p.border-dashed'), page.locator('#email-closing'),
+      exact(page, t('Greeting', '称呼')), exact(page, t('Send me a test', '给我发一封测试')), exact(page, t('Save', '保存')), page.locator('main').getByText(t('Preview', '预览'), { exact: true }).last(),
+    ],
   },
   activity: {
     path: '/admin/settings/activity', crop: down(({ page }) => page.locator('main table tbody tr').nth(4), { space: 6 }),

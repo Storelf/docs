@@ -39,6 +39,7 @@ export const routes = {
   'card-payments': card('/admin/settings/payments/stripe-connect', 'Card payments', '收款账户'),
   access: card('/admin/teams', 'Admin access', '后台权限'),
   texts: card('/admin/settings/texts', 'Text messages', '短信'),
+  'customer-emails': card('/admin/settings/emails', 'Emails to customers', '顾客邮件'),
   activity: card('/admin/settings/activity', 'Activity log', '操作记录'),
   'daily-email': card('/admin/settings/daily-digest', 'Daily email', '每日邮件'),
 }
@@ -72,6 +73,7 @@ export const where = {
   'marketing-birthday': from('marketing', say('Under **Birthday**, press **Set up**.', '在**生日祝福**下面点**设置**。')),
   'team-more': from('team', say('For numbers 4 and 5: at the right of a person, press **⋯**.', '要看到 4 和 5，点一位员工右边的 **⋯** 。')),
   role: from('access', say('Press **Create role**.', '点**新建角色**。')),
+  'customer-email': from('customer-emails', say('Press an email in the list, such as **Reminder**.', '在列表里点一封邮件，例如**预约提醒**。')),
   'staff-member': from('team', say('Press the name of the person.', '点这位员工的名字。')),
   'roster-hours': from('roster', say('Press a name on the left of the roster.', '点排班左边的名字。')),
 
