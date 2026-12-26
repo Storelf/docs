@@ -19,6 +19,8 @@ Storelf writes to the customer whenever something about the booking changes. The
 
 The link **View booking** in the email works until a week after the booking.
 
+You can change the words of these emails under [Emails to customers](/settings/customer-emails).
+
 ## Texts to customers
 
 Storelf can also text them. Out of the box they get a reminder the day before; each store can change that.

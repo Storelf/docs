@@ -49,6 +49,7 @@ export const sections = [
     ['settings/web-address', 'Web address', '网址'],
     ['settings/card-payments', 'Card payments', '收款账户'],
     ['settings/text-messages', 'Text messages', '短信'],
+    ['settings/customer-emails', 'Emails to customers', '顾客邮件'],
     ['settings/activity-log', 'Activity log', '操作记录'],
   ] },
   { title: ['Storelf app', 'Storelf App'], pages: [

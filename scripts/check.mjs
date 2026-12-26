@@ -80,7 +80,7 @@ for (const name of [...Object.keys(pictures), ...Object.keys(appPictures)]) if (
 if (existsSync(join(root, '.vitepress/dist'))) for (const file of files) {
   const built = path => join(root, '.vitepress/dist', path)
   if (!existsSync(built(file.replace(/\.md$/, '.html')))) { problems.push(`${file}: not built`); continue }
-  if (/\*\*/.test(readFileSync(built(file.replace(/\.md$/, '.html')), 'utf8').replace(/<script[\s\S]*?<\/script>/g, ''))) problems.push(`${file}: bold text shows its stars`)
+  if (/\*\*/.test(readFileSync(built(file.replace(/\.md$/, '.html')), 'utf8').replace(/<script[\s\S]*?<\/script>|<code[\s\S]*?<\/code>/g, ''))) problems.push(`${file}: bold text shows its stars`)
   // VitePress checks pages, not the headings after a #.
   for (const [, path, heading] of readFileSync(join(root, file), 'utf8').matchAll(/\]\((\/[^)#]*)#([^)]+)\)/g)) {
     const target = built(`${path.endsWith('/') ? `${path}index` : path}.html`)
