@@ -419,7 +419,7 @@ export default {
   },
   activity: {
     path: '/admin/settings/activity', crop: down(({ page }) => page.locator('main table tbody tr').nth(4), { space: 6 }),
-    marks: ({ page }) => [page.locator('main select').first(), page.locator('main select').nth(1), page.getByText('Front desk Mac').first()],
+    marks: ({ page, t }) => [page.locator('main label').filter({ hasText: t('Any day', '所有日期') }), page.locator('main select').first(), page.locator('main select').nth(1), page.getByText('Front desk Mac').first()],
   },
 
   // The case study: half of every service for the person who did it
