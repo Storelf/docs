@@ -13,7 +13,7 @@ Open **Settings › Features** to see what your store has. If it is there, ask t
 In **Settings › Plan and billing**. Only the owner can open it.
 
 **Is there a fee on payments?**
-Only on payments customers make online, for example for gift cards. See [Card payments](/settings/card-payments#where-the-money-goes).
+Only on payments customers make online, for gift cards and deposits. See [Card payments](/settings/card-payments#where-the-money-goes).
 
 ## Bookings
 
