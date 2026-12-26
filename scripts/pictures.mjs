@@ -413,6 +413,10 @@ export default {
     path: '/admin/settings/daily-digest', crop: async ({ page, t }) => ({ around: [page.getByRole('switch').first(), exact(page, t('Save', '保存')).first()], space: 36 }),
     marks: ({ page, t }) => [page.getByText(t('Email me every day', '每天给我发邮件')), page.getByText(t('Allow daily emails for this store', '允许这家店发送每日邮件'))],
   },
+  texts: {
+    path: '/admin/settings/texts', crop: down(({ page }) => page.locator('main table tbody tr').nth(4), { space: 6 }),
+    marks: ({ page, t }) => [page.getByText(t('Left in your plan this month', '本月套餐剩余')), page.getByText(t('Bought texts left', '已购短信剩余')), page.getByRole('link', { name: t('Buy text messages', '购买短信') }), page.locator('main table').first().locator('thead th').last()],
+  },
   activity: {
     path: '/admin/settings/activity', crop: down(({ page }) => page.locator('main table tbody tr').nth(4), { space: 6 }),
     marks: ({ page }) => [page.locator('main select').first(), page.locator('main select').nth(1), page.getByText('Front desk Mac').first()],

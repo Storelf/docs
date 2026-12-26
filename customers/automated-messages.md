@@ -40,7 +40,7 @@ Leave **Your words** empty to use our text: each customer then gets it in their 
 
 ## Texts
 
-Texts count towards your texts of the month. Automated messages use at most 80% of them, so [booking reminders](/bookings/emails) still go out. After that only the emails are sent.
+Texts count towards your texts of the month. Automated messages use at most 80% of them, so [booking reminders](/bookings/emails) still go out. After that, texts you [bought](/settings/text-messages) are used. When there are none, the customer gets an email instead, if they agreed to emails.
 
 ## When someone wants no more
 

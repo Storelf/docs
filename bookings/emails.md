@@ -33,7 +33,7 @@ Storelf can also text them. Out of the box they get a reminder the day before; e
 
 A text names the service, the time and your store, in the customer’s language. If the store has a phone number, the reminder has it too. A request you have not answered yet is not texted.
 
-Your plan sets how many texts you can send each month; texted invoices count too, and a long text counts as more than one. How many you have used is under **Settings › Plan and billing**, and you get an email before they run out. After that only emails go out until the next month. Bookings carry on as usual.
+Your plan sets how many texts you can send each month; texted invoices count too, and a long text counts as more than one. You get an email before they run out. After that only emails go out until the next month, unless you [buy more](/settings/text-messages). Bookings carry on as usual.
 
 ## Emails to you
 
@@ -45,7 +45,7 @@ They go to the address in **Settings › Store details**. What you see for yours
 
 - Look at the address on the booking. A typing mistake is the usual reason.
 - Ask them to look in their spam folder.
-- For a text, look at the mobile number, and whether you have texts left this month.
+- For a text, look at the mobile number, and whether it is in the [list of texts](/settings/text-messages).
 - A walk-in without an email or mobile gets nothing.
 - Nothing is sent for someone you register after their service has finished.
 
