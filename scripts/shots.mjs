@@ -187,6 +187,7 @@ async function take(name, picture, language, again = true) {
   await show(/tenant-defaults\/favicon\.png/, 'scripts/art/mark.svg')
   await show(/\/logo(-dark)?\.png/, 'public/logo.svg')
   await show(/\/harbour\/logo\.svg/, 'scripts/art/logo.svg')
+  await show(/\/harbour\/logo-dark\.svg/, 'scripts/art/logo-dark.svg')
   await show(/\/harbour\/hero\.jpg/, 'scripts/art/hero.jpg')
   // The central site tells the admin its plan, and does not run here. Two stores need Advanced.
   await context.route(url => url.hostname.endsWith('localhost') && url.pathname.startsWith('/admin'), async route => {
@@ -197,6 +198,13 @@ async function take(name, picture, language, again = true) {
     if (!/html|json/.test(response.headers()['content-type'] || '')) return route.fulfill({ response })
     const body = (await response.text()).replace(/(plan_name(?:"|&quot;):(?:"|&quot;))Starter/g, '$1Advanced').replace(/(plan_slug(?:"|&quot;):(?:"|&quot;))starter/g, '$1advanced').replace(/(plan_is_free(?:"|&quot;):)true/g, '$1false')
     return route.fulfill({ response, body })
+  })
+  // The light logo for dark themes is not one of the options that the demo store can be given below.
+  if (picture.darkLogo) await context.route(url => url.hostname.endsWith('localhost'), async route => {
+    if (route.request().method() !== 'GET' || route.request().resourceType() !== 'document') return route.fallback()
+    const response = await route.fetch({ headers: { ...route.request().headers(), ...store }, maxRedirects: 0 })
+    if (response.status() !== 200) return route.fallback()
+    return route.fulfill({ response, body: (await response.text()).replace(/(logo_dark_url(?:"|&quot;):)null/g, (all, key) => `${key}${key.slice(13, -1)}/harbour/logo-dark.svg${key.slice(13, -1)}`) })
   })
   const page = await context.newPage()
   page.setDefaultTimeout(15000)
@@ -218,7 +226,8 @@ async function take(name, picture, language, again = true) {
     if (picture.path) await go(typeof picture.path === 'function' ? picture.path(tools) : picture.path)
     await picture.act?.(tools)
     await page.waitForTimeout(700)
-    await page.addStyleTag({ content: `${demo.hide.join(',')}{visibility:hidden!important} *{caret-color:transparent!important;scrollbar-width:none!important} ${own}{visibility:hidden!important}` })
+    // Also in a preview of the storefront; the preview of an email runs no scripts and would never answer.
+    for (const frame of page.frames().filter(frame => frame.url().startsWith(demo.baseURL))) await frame.addStyleTag({ content: `${demo.hide.join(',')}{visibility:hidden!important} *{caret-color:transparent!important;scrollbar-width:none!important} ${own}{visibility:hidden!important}` })
     await page.evaluate(() => document.activeElement?.blur())
     // Pages scroll inside a box: a window as tall as its contents shows everything.
     if (!picture.fixed) {

@@ -35,7 +35,7 @@ Storelf 打理接受预约的店铺每天要做的事：日历、收款、礼品
 [入口在哪里](/zh/start/find)用图说明怎么打开、菜单在哪里。
 
 - **后台**：用浏览器打开，给店主、店长和前台用。
-- **店铺前台**：顾客预约和购买礼品卡的网站，Storelf 已经包含，见[店铺前台和标志](/zh/settings/storefront)。
+- **店铺前台**：顾客预约和购买礼品卡的网站，Storelf 已经包含，见[店铺前台和 Logo](/zh/settings/storefront)。
 - **Storelf App**：给前台、店主和员工用，见 [App 介绍](/zh/app/overview)。
 
 ## 下一步

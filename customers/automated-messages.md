@@ -25,7 +25,7 @@ Two messages that go out by themselves: one for a customer’s **birthday**, and
 
 1. **Send this message automatically.** Under it you see how many customers would get it today.
 2. **When.** On the birthday or some days before. For win back: how long after the last visit.
-3. **Send by.** Email, text or both, and how many customers accept each.
+3. **Send by.** Email, SMS or both, and how many customers accept each.
 4. **Points as a gift.** Added to the customer’s account. You see this when your store gives [points](/customers/membership).
 5. **Preview.** Changes while you type. **Email me a test** sends it to you.
 
@@ -33,15 +33,15 @@ Leave **Your words** empty to use our text: each customer then gets it in their 
 
 ## Who gets one
 
-- Only customers who agreed to offers, separately for email and text. They choose it when they buy a gift card or in their account. You cannot agree for them.
+- Only customers who agreed to offers, separately for email and SMS. They choose it when they buy a gift card or in their account. You cannot agree for them.
 - **Birthday:** once a year. Customers who gave only the month get it at the start of that month.
 - **Win back:** once each time they stay away, and only when nothing is booked. When you turn it on, customers who stopped coming long ago are not written to.
 - Messages go out between 10:00 and 19:00, your store’s time.
 
-## Texts
+## SMS
 
-Texts count towards your texts of the month. Automated messages use at most 80% of them, so [booking reminders](/bookings/emails) still go out. After that, texts you [bought](/settings/text-messages) are used. When there are none, the customer gets an email instead, if they agreed to emails.
+SMS count towards your SMS of the month. Automated messages use at most 80% of them, so [booking reminders](/bookings/emails) still go out. After that, SMS you [bought](/settings/text-messages) are used. When there are none, the customer gets an email instead, if they agreed to emails.
 
 ## When someone wants no more
 
-Every message has a link. It opens a page of your store where the customer stops emails, texts or both, without signing in. Emails and texts about their bookings and purchases still arrive.
+Every message has a link. It opens a page of your store where the customer stops emails, SMS or both, without signing in. Emails and SMS about their bookings and purchases still arrive.

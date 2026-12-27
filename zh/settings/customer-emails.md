@@ -53,7 +53,7 @@ description: 自己写顾客收到的邮件：每种语言的标题和正文，�
 - 生日、挽回等优惠消息，在[自动消息](/zh/customers/automated-messages)里写。
 - 手机短信的文字不能改。发哪些短信，在[邮件和短信](/zh/bookings/emails)里选。
 - 带登录验证码的邮件是固定的。
-- 标志和颜色来自[店铺前台](/zh/settings/storefront)的设置。
+- Logo 和颜色来自[店铺前台](/zh/settings/storefront)的设置。
 
 ## 顾客收到的不是你写的内容 {#missing}
 

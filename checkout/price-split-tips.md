@@ -32,7 +32,7 @@ Tips are off until you turn them on.
 
 1. **Take tips at checkout.** Adds a tip field for each person on the sale.
 2. **Staff commission.** The share your team earns: see [Commission and staff pay](/team/pay).
-3. **Health funds.** The funds to choose from at checkout. Remove those you never see, or add one.
+3. **Health fund.** Turn it on if private health funds pay towards your services. Below it are the funds to choose from at checkout: remove those you never see, or add one.
 
 A tip belongs to the person it is for, in full. It is not part of your revenue, but it is in the payment, so your cash drawer and EFTPOS total still match.
 

@@ -27,7 +27,7 @@ For something that is not a service, press **Add another item** and type a name 
 | --- | --- |
 | **Cash** | Records the amount |
 | **EFTPOS** | Records the amount. Take the card on your own terminal: the two are not connected |
-| **Health fund** | Records the fund and amount. The claim itself is not sent from Storelf |
+| **Health fund** | Shown when it is [turned on](/checkout/price-split-tips#tips). Records the fund and amount. The claim itself is not sent from Storelf |
 | **Paper voucher** | Records a voucher from outside Storelf, with its number |
 | **Gift card** | Takes the amount off a gift card from your store: see [Redeem a gift card](/gift-cards/redeem) |
 

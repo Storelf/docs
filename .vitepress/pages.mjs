@@ -12,7 +12,7 @@ export const sections = [
     ['bookings/online', 'Online booking page', '在线预约页'],
     ['bookings/rules', 'Booking rules', '预约规则'],
     ['bookings/deposits', 'Deposits', '订金'],
-    ['bookings/emails', 'Emails and texts', '邮件和短信'],
+    ['bookings/emails', 'Emails and SMS', '邮件和短信'],
   ] },
   { title: ['Checkout and sales', '收款与销售'], pages: [
     ['checkout/take-payment', 'Take a payment', '收款'],
@@ -45,11 +45,11 @@ export const sections = [
     ['reports/daily-email', 'Daily email', '每日邮件'],
   ] },
   { title: ['Your store', '店铺设置'], pages: [
-    ['settings/storefront', 'Storefront and logo', '店铺前台和标志'],
+    ['settings/storefront', 'Storefront and logo', '店铺前台和 Logo'],
     ['settings/web-address', 'Web address', '网址'],
     ['settings/own-website', 'Your own website', '自己的网站'],
     ['settings/card-payments', 'Card payments', '收款账户'],
-    ['settings/text-messages', 'Text messages', '短信'],
+    ['settings/text-messages', 'SMS', '短信'],
     ['settings/customer-emails', 'Emails to customers', '顾客邮件'],
     ['settings/activity-log', 'Activity log', '操作记录'],
   ] },

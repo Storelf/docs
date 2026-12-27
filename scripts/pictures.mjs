@@ -164,7 +164,7 @@ export default {
     path: '/admin/booking-settings', crop: down(({ page, t }) => page.getByText(t(/^Automatically confirm/, /^自动确认/)).locator('xpath=..')),
     marks: ({ page, t }) => [
       page.getByText(t('Set up online bookings', '设置在线预约')), exact(page, t('Edit', '编辑')), page.getByText(t(/^How far ahead/, /^客人可以预约未来/)).locator('xpath=..'),
-      page.getByText(t(/^Deposit when booking online/, /^网上预约收订金/)).locator('xpath=..'), page.getByText(t(/^Texts to customers/, /^发给顾客的短信/)).locator('xpath=..'),
+      page.getByText(t(/^Deposit when booking online/, /^网上预约收订金/)).locator('xpath=..'), page.getByText(t(/^SMS to customers/, /^发给顾客的短信/)).locator('xpath=..'),
       page.getByText(t(/^Bookings without payment/, /^无需付款的预约/)).locator('xpath=..'), page.getByText(t(/^Automatically confirm/, /^自动确认/)).locator('xpath=..'),
     ],
   },
@@ -179,7 +179,7 @@ export default {
       await tools.page.locator('#text_messages').click()
     },
     crop: async ({ page, t }) => ({ around: [page.locator('#text_messages_title'), page.getByText(t('Reminder, confirmation and changes', '提醒、确认和变更'), { exact: true }).last()], space: 12 }),
-    marks: ({ page, t }) => [[page.getByText(t('No texts', '不发短信'), { exact: true }).last(), 'right'], [page.getByText(t('Reminder the day before', '前一天提醒'), { exact: true }).last(), 'right'], [page.getByText(t('Reminder, confirmation and changes', '提醒、确认和变更'), { exact: true }).last(), 'right']],
+    marks: ({ page, t }) => [[page.getByText(t('No SMS', '不发短信'), { exact: true }).last(), 'right'], [page.getByText(t('Reminder the day before', '前一天提醒'), { exact: true }).last(), 'right'], [page.getByText(t('Reminder, confirmation and changes', '提醒、确认和变更'), { exact: true }).last(), 'right']],
   },
   'google-links': {
     path: '/admin/booking-settings', crop: async ({ page, t }) => ({ left: 270, right: 1180, around: [page.getByText(t('Booking links for Google', 'Google 预约链接')), page.getByText('Deep tissue massage').first()] }),
@@ -290,8 +290,8 @@ export default {
   },
   'checkout-settings': {
     path: '/admin/settings/checkout', act: ({ page, t }) => page.getByLabel(t('Staff commission', '员工分成')).fill('50'),
-    crop: async ({ page, t }) => ({ around: [page.getByText(t('Take tips at checkout', '收款时加小费')).locator('xpath=..'), page.getByText(t('Customers can pick these when they pay with a health fund.', '顾客用健康基金付款时可以选这些。')), page.getByText('Medibank')], space: 30 }),
-    marks: ({ page, t }) => [page.getByRole('switch', { name: t('Take tips at checkout', '收款时加小费') }), page.getByLabel(t('Staff commission', '员工分成')), page.getByText('Medibank', { exact: true }).locator('xpath=..')],
+    crop: async ({ page, t }) => ({ around: [page.getByText(t('Take tips at checkout', '收款时加小费')).locator('xpath=..'), page.getByRole('switch', { name: t('Health fund', '健康基金') }), page.getByText('Westfund'), exact(page, t('Add', '添加')), page.getByText(t(/^For stores whose services/, /^适合可由/))], space: 30 }),
+    marks: ({ page, t }) => [page.getByRole('switch', { name: t('Take tips at checkout', '收款时加小费') }), page.getByLabel(t('Staff commission', '员工分成')), page.getByRole('switch', { name: t('Health fund', '健康基金') })],
   },
 
   // Gift cards
@@ -301,8 +301,8 @@ export default {
     cards: true, path: '/admin/gift-cards/products', crop: down(({ page }) => page.locator('main table').last(), { space: 20 }),
     marks: ({ page, t }) => [page.getByText(t('Add gift card', '添加礼品卡'), { exact: true }), page.getByText('$250, $400'), page.locator('main table tbody tr').first().getByRole('button').last()],
   },
-  storefront: { cards: true, customer: true, path: '/', crop: async () => ({ left: 0, top: 0, right: 1180, bottom: 1500 }),
-    marks: ({ page }) => [page.locator('header a').first(), page.locator('main h1').first(), page.locator('main a[href$="/book"]').first(), page.locator('main img').first(), page.locator('main a[href*="/gift-card/"]').first().locator('xpath=ancestor::article[1]').or(page.locator('main a[href*="/gift-card/"]')).first()],
+  storefront: { cards: true, customer: true, path: '/', crop: async () => ({ left: 0, top: 0, right: 1180, bottom: 1250 }),
+    marks: ({ page }) => [page.locator('header a').first(), page.locator('main h1').first(), page.locator('main a[href$="/book"]').first(), page.getByText('Acupuncture', { exact: true }).first().locator('xpath=ancestor::*[contains(., "$120")][1]'), page.locator('main img').first(), page.locator('main a[href*="/gift-card/"]').first()],
   },
   'gift-orders': {
     path: '/admin/gift-cards/orders', crop: down(({ page }) => page.locator('main table tbody tr').nth(5), { space: 6 }),
@@ -413,10 +413,23 @@ export default {
     path: '/admin/reports/sales', crop: down(({ page, t }) => page.getByText(t('How customers paid', '顾客怎么付款')).first(), { space: 190 }),
     marks: ({ page, t }) => [page.getByText(t('This month', '本月'), { exact: true }).first().locator('xpath=..'), page.getByText(t('Revenue', '营业额'), { exact: true }).first().locator('xpath=..'), page.getByText(t('Without gift cards and vouchers', '不含礼品卡和代金券')).locator('xpath=..'), page.getByText(t('Download CSV', '下载 CSV')).first()],
   },
+  themes: {
+    cards: true, path: '/admin/settings/storefront', crop: down(({ page, t }) => page.getByText(t('Sunny', '阳光'), { exact: true }), { space: 90 }),
+    marks: ({ page, t }) => [page.getByRole('group', { name: t('Filter themes', '筛选主题') }), page.getByText(t('In use', '使用中'), { exact: true }), page.locator('main').getByText(t('Try on my store', '用我的店铺试看'), { exact: true }).first()],
+  },
+  'theme-try': {
+    cards: true, darkLogo: true, path: '/admin/settings/storefront', fixed: true,
+    act: async ({ page, t }) => {
+      await page.getByRole('listitem').filter({ hasText: t('Black & gold', '黑金') }).getByRole('button').last().click()
+      await page.getByRole('dialog').frameLocator('iframe').locator('main h1').waitFor()
+      await page.waitForTimeout(1500)
+    },
+    marks: ({ panel, t }) => [[panel.getByRole('button', { name: t('Previous theme', '上一个主题') }).locator('xpath=..'), 'left'], [panel.getByRole('button', { name: t('Tablet', '平板') }).locator('xpath=..'), 'left'], panel.getByRole('button', { name: t('Use this theme', '使用此主题') })],
+  },
   appearance: {
     cards: true, path: '/admin/settings/storefront-appearance', fixed: true,
-    // Ends above the switch for the Storelf link: its text is about plans.
-    crop: async ({ page }) => ({ left: 0, top: 0, right: 1180, bottom: (await page.getByText(/always shown on the free plan|免费套餐始终显示/).boundingBox()).y - 46 }),
+    act: ({ page }) => page.frameLocator('iframe').locator('main h1').waitFor(),
+    marks: ({ page, t }) => [page.getByRole('tablist').first(), page.getByRole('group', { name: t('Logo', 'Logo'), exact: true }), page.getByRole('group', { name: t('Logo for dark backgrounds', '深色背景用的 Logo') }), page.getByRole('group', { name: t('Browser icon', '浏览器图标') }), page.locator('iframe').first()],
   },
   digest: {
     path: '/admin/settings/daily-digest', crop: async ({ page, t }) => ({ around: [page.getByRole('switch').first(), exact(page, t('Save', '保存')).first()], space: 36 }),
@@ -424,7 +437,7 @@ export default {
   },
   texts: {
     path: '/admin/settings/texts', crop: down(({ page }) => page.locator('main table tbody tr').nth(4), { space: 6 }),
-    marks: ({ page, t }) => [page.getByText(t('Left in your plan this month', '本月套餐剩余')), page.getByText(t('Bought texts left', '已购短信剩余')), page.getByRole('link', { name: t('Buy text messages', '购买短信') }), page.locator('main table').first().locator('thead th').last()],
+    marks: ({ page, t }) => [page.getByText(t('Left in your plan this month', '本月套餐剩余')), page.getByText(t('Bought SMS left', '已购短信剩余')), page.getByRole('link', { name: t('Buy SMS', '购买短信') }), page.locator('main table').first().locator('thead th').last()],
   },
   'customer-emails': {
     path: '/admin/settings/emails', crop: down(({ page, t }) => page.locator('main').getByText(t('Request declined', '申请被拒绝'), { exact: true }).filter({ visible: true }).first(), { space: 40 }),

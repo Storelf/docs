@@ -39,7 +39,7 @@ Storelf 有三个部分。说明书里每张图的上方，都写着这是哪一
 2. **礼品卡**：见[在线卖礼品卡](/zh/gift-cards/sell-online)。
 3. **立即预约**：见[在线预约页](/zh/bookings/online)。
 
-内容在后台修改，见[店铺前台和标志](/zh/settings/storefront)。
+内容在后台修改，见[店铺前台和 Logo](/zh/settings/storefront)。
 
 ## App：Mac 和 iPad {#counter}
 
