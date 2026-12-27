@@ -8,6 +8,8 @@ description: Show your services, prices, opening hours, locations and booking bu
 
 Already have a website? Keep it. A few lines show your services, prices, opening hours, locations and gift cards there, with buttons that open booking. Change a price in Storelf and your website follows.
 
+No website yet, or time for a new one? [Start with a finished one](#start-with-a-finished-website).
+
 ## Before you start
 
 - Your storefront must be open to everyone. Your website can then show what your storefront already shows.
@@ -48,6 +50,21 @@ They take the font and colours of your page, and the language of the page if Sto
 
 The words inside a part show until your store answers, or if it cannot be reached.
 
+## Start with a finished website
+
+[storelf-starter](https://github.com/Storelf/storelf-starter) is a one-page website, free to copy. It already shows your services with prices, About text, gift cards, map and opening hours, and whether you are open now. The shop in the pictures is made up.
+
+![A finished one-page website with a picture, a booking button and the price list](/images/en/website-starter.webp)
+
+![The same website on a phone: top, services and map](/images/en/website-starter-phone.webp)
+
+1. Open [storelf-starter](https://github.com/Storelf/storelf-starter) and press **Deploy with Vercel**. You get your own copy and it is published at once. You need an account at GitHub and at Vercel.
+2. In the file `index.html`, change `demo-store.json` to the web address of your store, such as `my-store.stores.au`.
+3. In the same file, write your name, the title and one sentence about your business.
+4. Put your own photos in `images`, and change the colours at the top of `style.css`.
+
+Not used to files like these? Send the link to the person who makes your website. It is a small job for them.
+
 ## A button for one service
 
 Open your booking page and choose the service. The number at the end of the address, such as `…/book?service=12`, is the one to use:
@@ -58,7 +75,14 @@ Open your booking page and choose the service. The number at the end of the addr
 
 ## Keep your own design
 
-You can keep your page exactly as it is and only let the words follow Storelf, for example the prices in your own table. Your web designer finds how in the [guide for developers](https://github.com/Storelf/storelf-js#your-own-design). It is open source and free to use.
+You can keep your page exactly as it is and only let the words follow Storelf, for example the prices in your own table. Your web designer finds how in the guide for developers.
+
+## For developers
+
+Both are open source and free to use:
+
+- [storelf-js](https://github.com/Storelf/storelf-js) is the script on this page. Its guide has every part, [your own design](https://github.com/Storelf/storelf-js#your-own-design), and how to use it in JavaScript or while building a static site.
+- [storelf-starter](https://github.com/Storelf/storelf-starter) is the finished website built on it: ordinary HTML and CSS, nothing to install.
 
 ## Good to know
 
