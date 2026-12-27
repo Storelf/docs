@@ -47,6 +47,7 @@ export const sections = [
   { title: ['Your store', '店铺设置'], pages: [
     ['settings/storefront', 'Storefront and logo', '店铺前台和标志'],
     ['settings/web-address', 'Web address', '网址'],
+    ['settings/own-website', 'Your own website', '自己的网站'],
     ['settings/card-payments', 'Card payments', '收款账户'],
     ['settings/text-messages', 'Text messages', '短信'],
     ['settings/activity-log', 'Activity log', '操作记录'],
