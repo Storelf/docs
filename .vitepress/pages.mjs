@@ -50,6 +50,7 @@ export const sections = [
     ['settings/own-website', 'Your own website', '自己的网站'],
     ['settings/card-payments', 'Card payments', '收款账户'],
     ['settings/text-messages', 'Text messages', '短信'],
+    ['settings/customer-emails', 'Emails to customers', '顾客邮件'],
     ['settings/activity-log', 'Activity log', '操作记录'],
   ] },
   { title: ['Storelf app', 'Storelf App'], pages: [
