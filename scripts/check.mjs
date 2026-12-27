@@ -50,6 +50,8 @@ for (const file of files) {
   const shows = [...source.matchAll(found)]
   if (page !== 'start/find.md') source.split('\n\n').forEach((part, index, parts) => {
     const inside = parts.slice(0, index).findLast(before => /^<\/?div/.test(before))?.startsWith('<div class="phones">')
+    // The website starter is not a part of Storelf: no menu leads to it.
+    if (/\/website-starter[\w-]*\.webp\)$/.test(part)) return
     if ((part.startsWith('<div class="phones">') || (part.startsWith('![') && !inside)) && !parts[index - 1].startsWith('<Where ')) add(`does not say how to get to: ${part.slice(0, 80)}`)
   })
   const seen = new Set()
