@@ -31,6 +31,7 @@ description: 在你已有的网站上显示服务、价格、营业时间、门�
 | 只显示一个分类 | `<storelf-price-list category="Massage"></storelf-price-list>` |
 | 营业时间 | `<storelf-hours></storelf-hours>` |
 | 所有门店的地址、电话和路线 | `<storelf-locations></storelf-locations>` |
+| Google 地图，图钉在门店地址上 | `<storelf-map></storelf-map>` |
 | 在线出售的礼品卡 | `<storelf-gift-cards></storelf-gift-cards>` |
 
 字体和颜色跟随你的页面；页面的语言 Storelf 支持时，也会用同样的语言。

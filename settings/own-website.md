@@ -31,6 +31,7 @@ Already have a website? Keep it. A few lines show your services, prices, opening
 | One category | `<storelf-price-list category="Massage"></storelf-price-list>` |
 | Opening hours | `<storelf-hours></storelf-hours>` |
 | Every location, with address, phone and directions | `<storelf-locations></storelf-locations>` |
+| A Google map with a pin at your address | `<storelf-map></storelf-map>` |
 | Gift cards you sell online | `<storelf-gift-cards></storelf-gift-cards>` |
 
 They take the font and colours of your page, and the language of the page if Storelf has it.
