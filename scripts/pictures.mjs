@@ -431,6 +431,10 @@ export default {
     act: ({ page }) => page.frameLocator('iframe').locator('main h1').waitFor(),
     marks: ({ page, t }) => [page.getByRole('tablist').first(), page.getByRole('group', { name: t('Logo', 'Logo'), exact: true }), page.getByRole('group', { name: t('Logo for dark backgrounds', '深色背景用的 Logo') }), page.getByRole('group', { name: t('Browser icon', '浏览器图标') }), page.locator('iframe').first()],
   },
+  pages: {
+    path: '/admin/settings/pages', crop: down(({ page }) => page.locator('main table tbody tr').last(), { space: 40 }),
+    marks: ({ page, t }) => [page.getByText(t('General text', '通用内容'), { exact: true }).first(), page.getByRole('button', { name: t('Add page', '添加页面') })],
+  },
   digest: {
     path: '/admin/settings/daily-digest', crop: async ({ page, t }) => ({ around: [page.getByRole('switch').first(), exact(page, t('Save', '保存')).first()], space: 36 }),
     marks: ({ page, t }) => [page.getByText(t('Email me every day', '每天给我发邮件')), page.getByText(t('Allow daily emails for this store', '允许这家店发送每日邮件'))],
