@@ -21,14 +21,16 @@ description: Collect reviews with a sign on the counter and by email, send happy
 
 <Where to="review-settings" />
 
-![Review settings with the two ways to ask, and the counter sign](/images/en/review-settings.webp)
+![Review settings with stars first chosen, Google's rules, and the counter sign](/images/en/review-settings.webp)
 
 1. **Ask customers for reviews.** Turns reviews on.
 2. **Google and private message together.** The customer chooses: a public review, or a message only you see.
-3. **Stars first.** The customer gives stars. 4 or 5 go on to Google. Lower ratings are first asked what went wrong.
-4. **Counter sign.** Download the QR code for a sign.
+3. **Stars first.** The customer gives stars. High ratings go on to Google. Lower ratings are first asked what went wrong, with a smaller link to Google below.
+4. **Goes on to Google.** From how many stars. You choose.
+5. **Google's rules.** Read them and tick the box, then save. The page then shows who confirmed, and when.
+6. **Counter sign.** Download the QR code for a sign.
 
-We suggest **Google and private message together**: Google asks stores not to invite only happy customers.
+We suggest **Google and private message together**. Google does not allow stores to invite only happy customers. It can remove your reviews or restrict your Business Profile, so using **Stars first** is your decision.
 
 ## How customers get there
 
