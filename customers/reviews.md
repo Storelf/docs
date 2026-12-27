@@ -1,5 +1,5 @@
 ---
-description: Collect reviews with a sign on the counter and by email, send happy customers to Google, and follow up with the others.
+description: Collect reviews with a sign on the counter and by email, let customers review you on Google, and follow up when someone was not happy.
 ---
 
 # Reviews
