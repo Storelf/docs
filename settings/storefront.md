@@ -68,6 +68,19 @@ In **Settings › Appearance**, press **Home page**. Here you change:
 
 In **Settings › Appearance**, press **Colours**. You start with the colours of your theme and change only what you like. A colour that would be hard to read is pointed out. **Back to the theme’s colours** undoes your changes.
 
+## Terms and privacy policy {#policies}
+
+Both are linked at the bottom of every page of your storefront. Until you write your own, customers see a general text with your store’s name and contact details.
+
+<Where to="pages" />
+
+![The Pages settings with the terms and the privacy policy, both still the general text](/images/en/pages.webp)
+
+1. **General text.** Customers still see our text here. Press the page, change it to match how you work, and press **Save changes**.
+2. **Add page.** Another page of text, for example the terms of one [gift card](/gift-cards/sell-online).
+
+Once you save your own terms, customers agree to them when they buy a gift card, unless that card has terms of its own. The general text is not legal advice: ask a lawyer if you are not sure what yours should say.
+
 ## Language {#language}
 
 **Storefront language** is at the bottom of **Settings › Storefront**. It is the language of the buttons and emails. Write your own words in the same language. It does not change the language of your admin.

@@ -35,6 +35,7 @@ export const routes = {
   'review-settings': card('/admin/feedback-settings', 'Reviews', '评价'),
   themes: card('/admin/settings/storefront', 'Storefront', '店铺前台'),
   appearance: card('/admin/settings/storefront-appearance', 'Appearance', '外观'),
+  pages: card('/admin/settings/pages', 'Pages', '页面管理'),
   'web-address': card('/admin/settings/custom-domain', 'Web address', '网址'),
   'card-payments': card('/admin/settings/payments/stripe-connect', 'Card payments', '收款账户'),
   access: card('/admin/teams', 'Admin access', '后台权限'),

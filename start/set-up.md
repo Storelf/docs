@@ -8,7 +8,7 @@ Do these in order. Each step works on its own, so you can stop and come back.
 
 ## 1. Your store
 
-Add the address and opening hours. Customers can only book while the store is open.
+The first time you open the admin, Storelf asks for your address and opening hours, then for your terms and privacy policy. Customers can only book while the store is open. The policies are filled in for you: change them now, or later under [Terms and privacy policy](/settings/storefront#policies).
 
 <Where to="stores" />
 
