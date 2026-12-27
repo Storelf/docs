@@ -25,7 +25,7 @@ You work in the admin, in any web browser. The home page shows what needs you no
 
 1. **The menu.** Every part of the store. People only see what their role allows.
 2. **Booking requests.** Accept one here, or open **Details** first. The card says how long you have to answer.
-3. **Things to do.** Requests, customers who asked you to call, and settings you have not finished.
+3. **Things to do.** Requests, customers who asked you to call, and settings you have not finished, such as choosing a [theme](/settings/storefront#themes) for your storefront.
 4. **Today’s numbers.** Bookings, sales, gift cards sold and your rating.
 5. **New booking.** For someone on the phone or at the door.
 6. **Hide amounts.** Covers the money on the screen when a customer can see it.
