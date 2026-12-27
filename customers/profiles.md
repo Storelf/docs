@@ -47,7 +47,7 @@ Search for the customer, or type their mobile or email. If exactly one profile m
 1. **Members, Not in lately.** Not in lately: no visit for 60 days and nothing booked.
 2. **New booking or checkout.** With this customer filled in.
 3. **Points.** See the tier and adjust points.
-4. **Marketing.** Whether they agreed to emails and texts.
+4. **Marketing.** Whether they agreed to emails and SMS.
 
 ## On your phone {#phone}
 

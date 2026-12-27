@@ -51,7 +51,7 @@ Open the email, press **⋯** and then **Use the standard text**. This is for on
 ## Other messages {#other}
 
 - Birthday, win-back and other offers have their own words under [Automated messages](/customers/automated-messages).
-- Texts to a mobile phone cannot be changed. You choose which ones go out under [Emails and texts](/bookings/emails).
+- SMS cannot be changed. You choose which ones go out under [Emails and SMS](/bookings/emails).
 - The email with a sign-in code is always the same.
 - The logo and colour come from your [storefront](/settings/storefront).
 

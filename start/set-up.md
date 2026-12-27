@@ -51,7 +51,7 @@ To be paid online, for gift cards or [deposits](/bookings/deposits), connect a S
 
 <Where to="appearance" />
 
-Upload your logo and pick a colour. See [Storefront and logo](/settings/storefront).
+Pick a theme and upload your logo. See [Storefront and logo](/settings/storefront).
 
 ## 8. Try it
 
@@ -65,6 +65,6 @@ Open your storefront on your phone and make a booking as a customer. It appears 
 
 1. **Stores.** Addresses and opening hours.
 2. **Booking rules.** How customers can book and cancel.
-3. **Appearance.** Colours, with a live preview.
+3. **Appearance.** Logo, home page and colours, with a live preview.
 4. **Card payments.** The account online payments go to.
 5. **Admin access.** Who can sign in and what they can do.

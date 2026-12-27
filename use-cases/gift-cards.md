@@ -23,7 +23,7 @@ description: "Prepare gift cards for Christmas, Mother’s Day and other busy da
 ## Two weeks before
 
 - Put the link to your gift card page on Instagram and in your email signature. It is your storefront followed by `/gift-cards`.
-- Write an announcement for the top of your [storefront](/settings/storefront#texts-and-language).
+- Write an announcement for the top of your [storefront](/settings/storefront#home).
 - Buy one yourself, for a small amount, to see what customers see. Then refund it.
 
 ## The last day

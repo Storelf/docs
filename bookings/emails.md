@@ -1,8 +1,8 @@
 ---
-description: Which emails and texts customers get about a booking, which emails your store gets, and when a calendar file comes with them.
+description: Which emails and SMS customers get about a booking, which emails your store gets, and when a calendar file comes with them.
 ---
 
-# Emails and texts
+# Emails and SMS
 
 <Devices on="phone" />
 
@@ -21,21 +21,21 @@ The link **View booking** in the email works until a week after the booking.
 
 You can change the words of these emails under [Emails to customers](/settings/customer-emails).
 
-## Texts to customers
+## SMS to customers
 
-Storelf can also text them. Out of the box they get a reminder the day before; each store can change that.
+Storelf can also send them SMS. Out of the box they get a reminder the day before; each store can change that.
 
 <Where to="booking-settings" />
 
-![The three choices for texts: none, the reminder, or all of them](/images/en/booking-texts.webp)
+![The three choices for SMS: none, the reminder, or all of them](/images/en/booking-texts.webp)
 
-1. **No texts.** Emails only.
+1. **No SMS.** Emails only.
 2. **Reminder the day before.** Also reaches customers who left only a phone number.
-3. **Reminder, confirmation and changes.** A text for a confirmed, moved or cancelled booking as well.
+3. **Reminder, confirmation and changes.** An SMS for a confirmed, moved or cancelled booking as well.
 
-A text names the service, the time and your store, in the customer’s language. If the store has a phone number, the reminder has it too. A request you have not answered yet is not texted.
+An SMS names the service, the time and your store, in the customer’s language. If the store has a phone number, the reminder has it too. A request you have not answered yet is not sent by SMS.
 
-Your plan sets how many texts you can send each month; texted invoices count too, and a long text counts as more than one. You get an email before they run out. After that only emails go out until the next month, unless you [buy more](/settings/text-messages). Bookings carry on as usual.
+Your plan sets how many SMS you can send each month; invoices sent by SMS count too, and a long message counts as more than one. You get an email before they run out. After that only emails go out until the next month, unless you [buy more](/settings/text-messages). Bookings carry on as usual.
 
 ## Emails to you
 
@@ -47,7 +47,7 @@ They go to the address in **Settings › Store details**. What you see for yours
 
 - Look at the address on the booking. A typing mistake is the usual reason.
 - Ask them to look in their spam folder.
-- For a text, look at the mobile number, and whether it is in the [list of texts](/settings/text-messages).
+- For an SMS, look at the mobile number, and whether it is in the [list of SMS](/settings/text-messages).
 - A walk-in without an email or mobile gets nothing.
 - Nothing is sent for someone you register after their service has finished.
 

@@ -23,7 +23,7 @@ description: 为圣诞节、母亲节等旺季准备礼品卡：卡面、面额�
 ## 提前两周
 
 - 把礼品卡页面的链接放到 Instagram 和邮件签名里，网址是店铺前台加上 `/gift-cards`。
-- 在[店铺前台](/zh/settings/storefront#文字和语言)顶部写一句公告。
+- 在[店铺前台](/zh/settings/storefront#home)顶部写一句公告。
 - 自己买一张小额的，看看顾客会看到什么，然后退款。
 
 ## 最后一天
