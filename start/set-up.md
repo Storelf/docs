@@ -45,7 +45,7 @@ Choose your business by its name or ABN, so your invoices are right: see [Enter 
 
 <Where to="card-payments" />
 
-To be paid online, for example for gift cards, connect a Stripe account in **Settings › Card payments**. See [Card payments](/settings/card-payments).
+To be paid online, for gift cards or [deposits](/bookings/deposits), connect a Stripe account in **Settings › Card payments**. See [Card payments](/settings/card-payments).
 
 ## 7. The look
 

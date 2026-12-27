@@ -45,7 +45,7 @@ description: 按顺序设置一家新店：地址和营业时间、服务、员�
 
 <Where to="card-payments" />
 
-要在网上收钱，例如卖礼品卡，先在**设置 › 收款账户**连接 Stripe 账户。见[收款账户](/zh/settings/card-payments)。
+要在网上收钱，例如卖礼品卡或收[预约订金](/zh/bookings/deposits)，先在**设置 › 收款账户**连接 Stripe 账户。见[收款账户](/zh/settings/card-payments)。
 
 ## 7. 外观
 
