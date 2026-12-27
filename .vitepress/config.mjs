@@ -161,6 +161,12 @@ export default defineConfig({
   sitemap: { hostname },
   markdown: {
     config(md) {
+      // Vue would fill in the {{…}} of `code` in a sentence, and show nothing. VitePress only prevents that in blocks.
+      const code = md.renderer.rules.code_inline
+      md.renderer.rules.code_inline = (tokens, index, ...rest) => {
+        tokens[index].attrSet('v-pre', '')
+        return code(tokens, index, ...rest)
+      }
       const image = md.renderer.rules.image
       md.renderer.rules.image = (tokens, index, ...rest) => {
         const src = tokens[index].attrGet('src')
