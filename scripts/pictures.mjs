@@ -364,8 +364,9 @@ export default {
     marks: ({ page, t }) => [page.getByText(t('Average rating', '平均评分')).locator('xpath=..'), page.getByText(t(/^Asked for contact/, /^希望联系/)).first(), page.getByText(t('Mark as contacted', '标为已联系')).first(), page.locator('main').getByText(t('Settings', '设置'), { exact: true })],
   },
   'review-settings': {
-    path: '/admin/feedback-settings', crop: down(({ page, t }) => page.getByText(t('Download PNG', '下载 PNG')), { left: 270 }),
-    marks: ({ page, t }) => [page.getByText(t('Ask customers for reviews', '邀请顾客评价')), page.getByText(t('Google and private message together', 'Google 和私下留言并排')), page.getByText(t('Stars first', '先打星'), { exact: true }), page.getByText(t('Download SVG', '下载 SVG'))],
+    path: '/admin/feedback-settings', act: async ({ page, t }) => { await page.getByRole('radio', { name: t(/^Stars first/, /^先打星/) }).check(); await page.locator('#stars').selectOption('4') },
+    crop: down(({ page, t }) => page.getByText(t('Download PNG', '下载 PNG')), { left: 270 }),
+    marks: ({ page, t }) => [page.getByText(t('Ask customers for reviews', '邀请顾客评价')), page.getByText(t('Google and private message together', 'Google 和私下留言并排')), page.getByText(t('Stars first', '先打星'), { exact: true }), page.locator('#stars'), page.locator('#confirmed'), page.getByText(t('Download SVG', '下载 SVG'))],
   },
 
   // Services and team
