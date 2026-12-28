@@ -414,17 +414,27 @@ export default {
     marks: ({ page, t }) => [page.getByText(t('This month', '本月'), { exact: true }).first().locator('xpath=..'), page.getByText(t('Revenue', '营业额'), { exact: true }).first().locator('xpath=..'), page.getByText(t('Without gift cards and vouchers', '不含礼品卡和代金券')).locator('xpath=..'), page.getByText(t('Download CSV', '下载 CSV')).first()],
   },
   themes: {
-    cards: true, path: '/admin/settings/storefront', crop: down(({ page, t }) => page.getByText(t('Sunny', '阳光'), { exact: true }), { space: 90 }),
-    marks: ({ page, t }) => [page.getByRole('group', { name: t('Filter themes', '筛选主题') }), page.getByText(t('In use', '使用中'), { exact: true }), page.locator('main').getByText(t('Try on my store', '用我的店铺试看'), { exact: true }).first()],
+    cards: true, path: '/admin/settings/storefront',
+    // Three themes in a row, and only those for one kind of business, so that they fit in one picture.
+    act: async ({ page, t }) => {
+      await page.setViewportSize({ width: 1440, height: 1000 })
+      await page.getByRole('button', { name: t('Kind of business', '行业') }).click()
+      await page.getByRole('option', { name: t('Hair & beauty', '美发与美容') }).click()
+      await page.getByRole('button', { name: t('Photos', '实拍'), exact: true }).click()
+      await page.waitForTimeout(1200)
+    },
+    crop: ({ page }) => ({ around: [page.locator('section[aria-labelledby=themes-heading]')], space: 28 }),
+    marks: ({ page, t }) => [page.getByRole('button', { name: t('Kind of business', '行业') }), page.getByRole('group', { name: t('Filter themes', '筛选主题') }), page.getByRole('button', { name: t('Dramatic', '酷炫大片'), exact: true }).locator('xpath=..'), page.locator('main').getByText(t('Try on my store', '用我的店铺试看'), { exact: true }).first()],
   },
   'theme-try': {
     cards: true, darkLogo: true, path: '/admin/settings/storefront', fixed: true,
     act: async ({ page, t }) => {
       await page.getByRole('listitem').filter({ hasText: t('Black & gold', '黑金') }).getByRole('button').last().click()
+      await page.getByRole('radio').nth(4).click()
       await page.getByRole('dialog').frameLocator('iframe').locator('main h1').waitFor()
       await page.waitForTimeout(1500)
     },
-    marks: ({ panel, t }) => [[panel.getByRole('button', { name: t('Previous theme', '上一个主题') }).locator('xpath=..'), 'left'], [panel.getByRole('button', { name: t('Tablet', '平板') }).locator('xpath=..'), 'left'], panel.getByRole('button', { name: t('Use this theme', '使用此主题') })],
+    marks: ({ panel, t }) => [[panel.getByRole('button', { name: t('Previous theme', '上一个主题') }).locator('xpath=..'), 'left'], panel.getByRole('radio').nth(4), [panel.getByRole('button', { name: t('Tablet', '平板') }).locator('xpath=..'), 'left'], panel.getByRole('button', { name: t('Use this theme', '使用此主题') })],
   },
   appearance: {
     cards: true, path: '/admin/settings/storefront-appearance', fixed: true,
