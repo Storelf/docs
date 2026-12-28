@@ -21,23 +21,29 @@ Your storefront is the website where customers book and buy gift cards. It is re
 
 ## Themes {#themes}
 
-A theme changes colours, letters and shapes. Your logo, words and photo stay as they are.
+A theme changes the whole page: colours, letters, the menu at the top, the first thing people see, how your services are listed, and the footer. Your logo and words stay as they are. Many themes are made for one kind of business, such as a clinic, a salon, a restaurant or a garage. You can still use any theme you like.
 
 <Where to="themes" />
 
-![The Storefront settings with six themes, the one in use marked](/images/en/themes.webp)
+![The Storefront settings showing the themes for hair and beauty](/images/en/themes.webp)
 
-1. **Filter.** Shows only light, dark or warm themes, for example.
-2. **In use.** The theme customers see now. **Customise** opens its colours, logo and words.
-3. **Try on my store.** Shows your own store in this theme. Customers do not see it yet.
+1. **Kind of business.** Starts with yours, if Storelf knows it from when you set up your store. The theme made for it comes first, then others that suit it. Choose **All kinds of business** to see every theme.
+2. **Style.** Shows only professional, dark or playful themes, for example.
+3. **Pictures.** What the themes show at the top: **Your photo**, **Photos** of your kind of business, **Dramatic** ones, dark with strong light, or a **Drawing**.
+4. **Try on my store.** Shows your own store in this theme. Customers do not see it yet.
+
+The theme customers see now says **In use**. **Customise** next to it opens its colours, logo and words.
+
+Any theme goes with any of these pictures. Our photos are free to use and need no credit. They do not show your own place, so put in [your own photo](#home) when you have a good one. If you try one of ours later, Storelf keeps yours, and you can go back to it.
 
 <Where to="theme-try" again />
 
 ![The store in the Black and gold theme, before it is used](/images/en/theme-try.webp)
 
 1. **Previous and next theme.** Compare them without going back.
-2. **Computer, tablet or phone.** Most customers book on a phone, so look at that one too.
-3. **Use this theme.** Customers see the new look straight away. Colours you changed yourself are replaced by those of the theme, and Storelf tells you before it does so.
+2. **Pictures.** Press one to see it in your store. Dramatic photos move slowly.
+3. **Computer, tablet or phone.** Most customers book on a phone, so look at that one too.
+4. **Use this theme.** Customers see the new look straight away. Colours you changed yourself are replaced by those of the theme, and Storelf tells you before it does so.
 
 ## Logo and brand colour {#logo}
 
@@ -59,7 +65,8 @@ Nothing changes for customers until you press **Save changes**.
 
 In **Settings › Appearance**, press **Home page**. Here you change:
 
-- **Photo**, **Headline**, **Text** and **Button** at the top of the page. Leave a field empty to use your store name and the standard words.
+- **Photo** at the top of the page. Upload your own, or press one under **Or choose one of our photos**; the list next to it shows those for other kinds of business.
+- **Headline**, **Text** and **Button**. Leave a field empty to use your store name and the standard words.
 - **Announcement above every page.** One short line, for example about holiday hours.
 - **About us.** The story of your business.
 - **Order of sections.** Move a part up or down with the arrows, or turn it off.
