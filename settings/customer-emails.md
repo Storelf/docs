@@ -1,5 +1,5 @@
 ---
-description: Write the subject and words of the emails your customers get, in each language, with a preview and a test.
+description: Choose which emails your customers get, and write their subject and words in each language, with a preview and a test.
 ---
 
 # Emails to customers
@@ -14,6 +14,17 @@ Storelf writes to your customers about bookings, gift cards, reviews and invoice
 
 1. **The email**, and when it is sent. Press it to change it.
 2. **Own text.** The languages for which you wrote your own words. A line means the standard text.
+3. **Sent.** Emails with a switch can be turned off.
+
+## Turn an email off {#switch}
+
+Press the switch. It counts from the next email on, for the whole store.
+
+- **Gift card balance** starts turned off. Turn it on if customers should get an email with what is left after they use a gift card.
+- **Always** stands beside emails your customers cannot do without: a confirmed, moved, declined or cancelled booking, a gift card and its receipt.
+- **When you send it** stands beside the invoice: it only goes out when somebody on your team sends it.
+- If a customer paid a deposit, got a refund or was charged a fee, the emails **Booked** and **Cancelled by the customer** still go out when they are turned off. They are the customer’s record of the money.
+- SMS do not change. You choose them under [Emails and SMS](/bookings/emails).
 
 ## Change an email {#change}
 

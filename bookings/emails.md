@@ -19,7 +19,7 @@ Storelf writes to the customer whenever something about the booking changes. The
 
 The link **View booking** in the email works until a week after the booking.
 
-You can change the words of these emails under [Emails to customers](/settings/customer-emails).
+You can change the words of these emails, and turn some of them off, under [Emails to customers](/settings/customer-emails).
 
 ## SMS to customers
 
@@ -41,7 +41,20 @@ Your plan sets how many SMS you can send each month; invoices sent by SMS count 
 
 Your store gets an email about new online bookings, changes and cancellations. It names the store and location, so you can tell them apart if you have several.
 
-They go to the address in **Settings › Store details**. What you see for yourself is under **Settings › My preferences**.
+They go to the address in **Settings › Store details**. Without one, they go to the owner and the people on the team who can see the finances.
+
+### Choose which ones you get {#store-emails}
+
+<Where to="store-emails" />
+
+![The switches for the emails to your store](/images/en/store-emails.webp)
+
+1. **Sent to.** The address that gets these emails.
+2. **A switch for each email.** All are on until you turn one off. Besides bookings there are gift cards, reviews and time off requests.
+
+**Request still waiting** warns you a few hours before a booking request lapses. Without it, a request is easier to miss.
+
+The bell does not change when you turn an email off. What the bell tells you is your own choice, under **Settings › My preferences**. Invitations, answers to time off requests, and emails about your plan and payments always go out.
 
 ## A customer did not get an email
 

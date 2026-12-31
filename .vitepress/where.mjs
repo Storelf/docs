@@ -41,6 +41,7 @@ export const routes = {
   access: card('/admin/teams', 'Admin access', '后台权限'),
   texts: card('/admin/settings/texts', 'SMS', '短信'),
   'customer-emails': card('/admin/settings/emails', 'Emails to customers', '顾客邮件'),
+  'store-emails': card('/admin/settings/store-emails', 'Emails to your store', '店铺通知邮件'),
   activity: card('/admin/settings/activity', 'Activity log', '操作记录'),
   'daily-email': card('/admin/settings/daily-digest', 'Daily email', '每日邮件'),
 }
