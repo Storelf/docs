@@ -462,7 +462,11 @@ export default {
       await saved
       await tools.go('/admin/settings/emails')
     },
-    marks: ({ page, t }) => [page.locator('main').getByRole('link', { name: t('Reminder', '预约提醒'), exact: true }).filter({ visible: true }).first(), page.locator('main table').getByText(t('English', '中文'), { exact: true }).filter({ visible: true }).first()],
+    marks: ({ page, t }) => [page.locator('main').getByRole('link', { name: t('Reminder', '预约提醒'), exact: true }).filter({ visible: true }).first(), page.locator('main table').getByText(t('English', '中文'), { exact: true }).filter({ visible: true }).first(), page.locator('main table').first().getByRole('switch').first()],
+  },
+  'store-emails': {
+    path: '/admin/settings/store-emails', crop: down(({ page }) => page.getByRole('switch').nth(8), { space: 40 }),
+    marks: ({ page, t }) => [page.getByText(t('Sent to', '发送到'), { exact: true }), page.getByRole('switch').first()],
   },
   'customer-email': {
     // Wide enough for the preview to stand beside the words.
